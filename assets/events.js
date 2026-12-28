@@ -53,7 +53,7 @@
       return '<div class="ev-row' + (strong(ev) ? ' strong' : '') + (past ? ' past' : '') + '">' +
         '<div class="ev-info"><div class="ev-date mono">' + dates + '</div>' +
           '<div class="ev-name">' + (ev.url ? '<a href="' + esc(E.safeUrl(ev.url)) + '"' + (E.isExternal(ev.url) ? ' rel="noopener"' : '') + '>' + esc(ev.name) + '</a>' : esc(ev.name)) +
-          (strong(ev) ? ' <span class="tag tag-pick">Strong overlap</span>' : '') + '</div>' +
+          (strong(ev) ? ' <span class="tag tag-pick">Strong overlap</span>' : '') + (past ? ' <span class="tag">Past</span>' : '') + '</div>' +
           '<div class="ev-city muted">' + esc(ev.city || '') + '</div>' +
           (ev.format ? '<div><span class="tag ' + (/exist/i.test(ev.format) ? 'tag-existing' : '') + '">' + esc(ev.format) + '</span></div>' : '') +
           (ev.owner ? '<div class="ev-owner"><span class="eyebrow">Owner</span> ' + esc(ev.owner) + '</div>' : '') + '</div>' +
@@ -62,6 +62,7 @@
             (inWindow ? '<i class="ev-bar" style="left:' + left.toFixed(2) + '%;width:' + width.toFixed(2) + '%"></i>' : '<em class="muted">outside Jan to Jun</em>') + '</div>' +
           '<div class="ev-marks">' + T.statusMark('Encord', (ev.encord || {}).status, 'enc') +
             picks.map(function (p) { return T.statusMark(shortName(p), (accs[p] || {}).status, 'a acc-mark-' + idx[p]); }).join('') + '</div>' +
+          (past && ev.outcome ? '<div class="ev-why"><b>What happened:</b> ' + esc(ev.outcome) + (ev.outcome_url ? ' ' + E.src(ev.outcome_url) : '') + ' <span class="tag tag-new">New</span></div>' : '') +
           (ev.why_it_matters ? '<div class="ev-why">' + esc(ev.why_it_matters) + '</div>' : '') +
           (ev.action ? '<div class="ev-why"><b>Action:</b> ' + esc(ev.action) + '</div>' : '') +
           (notes.length ? '<details class="ev-notes"><summary>Sources and notes</summary><ul>' + notes.join('') + '</ul></details>' : '') +

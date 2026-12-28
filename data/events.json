@@ -35,7 +35,7 @@
         "note": "No link found."
       }
     ],
-    "why_it_matters": "Encord's only confirmed 2027 event; book meetings with any account staff who come to Las Vegas."
+    "why_it_matters": "{{2027-01-10|Encord's only confirmed 2027 event; book meetings with any account staff who come to Las Vegas.|Encord was listed as a sponsor. Next step: follow up with anyone from these accounts who stopped by.}}"
   },
   {
     "name": "45th J.P. Morgan Healthcare Conference",
@@ -73,7 +73,7 @@
         "note": "No link found."
       }
     ],
-    "why_it_matters": "J&J's leaders will be in San Francisco that week, a short drive from the Polyphonic AI team in Santa Clara."
+    "why_it_matters": "J&J's leaders {{2027-01-15|will be|were due to be}} in San Francisco that week, a short drive from the Polyphonic AI team in Santa Clara."
   },
   {
     "name": "NVIDIA GTC 2027",
@@ -352,7 +352,7 @@
     "encord": {
       "status": "unknown",
       "source_url": "https://encord.com/events/",
-      "note": "Not on Encord's 2026 list. The speaker call closes 2026-12-30."
+      "note": "Not on Encord's 2026 list. The speaker call {{2026-12-31|closes|was due to close}} 2026-12-30."
     },
     "accounts": [
       {
@@ -377,7 +377,7 @@
         "note": "No link found."
       }
     ],
-    "why_it_matters": "The East Coast's biggest robotics show (organiser says 5,000+ attendees); Encord could still apply to speak by 2026-12-30."
+    "why_it_matters": "The East Coast's biggest robotics show (organiser says 5,000+ attendees); {{2026-12-31|Encord could still apply to speak by 2026-12-30|the call for speakers was due to close on 2026-12-30}}."
   },
   {
     "name": "NY Tech Week 2027 (a16z)",
@@ -390,7 +390,7 @@
     "encord": {
       "status": "unknown",
       "source_url": "https://encord.com/events/",
-      "note": "Encord opened its NYC office in Sep 2026 and ran AI After Hours NYC in Mar 2026; no Tech Week event listed. Host sign-ups for 2027 are not open yet."
+      "note": "Encord opened its NYC office in Sep 2026 and ran AI After Hours NYC in Mar 2026; no Tech Week event listed. Host sign-ups for 2027 were not open when checked."
     },
     "accounts": [
       {
@@ -474,7 +474,7 @@
         "status": "attended before",
         "who": null,
         "source_url": "https://www.medicaldesignandoutsourcing.com/jnj-robotics-rd-ottava-folding-arms-soothing-sounds-and-haptics-capability/",
-        "note": "J&J unveiled its OTTAVA robot at the July 2026 SRS meeting (MDO, 2026-07-31). Not on the 2027 partner logos served on the SRS page today."
+        "note": "J&J unveiled its OTTAVA robot at the July 2026 SRS meeting (MDO, 2026-07-31). Not among the 2027 partner logos on the SRS page when checked."
       },
       {
         "slug": "skild-ai",

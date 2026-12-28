@@ -14,7 +14,7 @@
         return r.text().then(function (t) {
           if (!t || !t.trim()) return { ok: false, data: null, empty: true, error: 'empty file' };
           try {
-            var d = JSON.parse(t);
+            var d = JSON.parse(t.replace(/\{\{(\d{4}-\d{2}-\d{2})\|([^|{}]*)\|([^|{}]*)\}\}/g, whenText));
             var empty = d == null || (Array.isArray(d) && d.length === 0) || (typeof d === 'object' && !Array.isArray(d) && Object.keys(d).length === 0);
             return { ok: !empty, data: d, empty: empty, error: empty ? 'no rows' : null };
           } catch (e) {
@@ -25,6 +25,9 @@
       .catch(function () { return { ok: false, data: null, empty: true, error: 'not reachable' }; });
     return cache[path];
   }
+
+  // Data text may hold {{2027-01-04|wording before that day|wording from that day on}}.
+  function whenText(m, day, before, after) { return todayUTC() < parseDate(day) ? before : after; }
 
   function arr(res) { return res && res.ok && Array.isArray(res.data) ? res.data : []; }
 
@@ -119,6 +122,7 @@
   // Newest first by publish date; undated items last.
   function byNewest(a, b) { return String(b.date || '').localeCompare(String(a.date || '')); }
   function todayUTC() {
+    if (C.ON) return parseDate(C.ON);
     var n = new Date();
     return new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()));
   }
@@ -127,6 +131,12 @@
     if (!d) return null;
     return Math.round((todayUTC() - d) / 86400000);
   }
+  // New = added or dated after the research was finished.
+  function isNew(x) {
+    x = x || {};
+    return [x.added || x.first_seen, x.date].some(function (d) { return d && parseDate(d) > parseDate(C.RESEARCHED); });
+  }
+  function newTag(x) { return isNew(x) ? ' <span class="tag tag-new">New</span>' : ''; }
   function maxDate(list) {
     var best = null;
     list.forEach(function (s) { var d = parseDate(s); if (d && (!best || d > best.d)) best = { d: d, s: s }; });
@@ -248,7 +258,7 @@
     C: C, load: load, arr: arr, picksFrom: picksFrom,
     defaultWeights: defaultWeights, score: score, segments: segments, band: band,
     esc: esc, src: src, page: page, isExternal: isExternal, hostOf: hostOf, safeUrl: safeUrl,
-    parseDate: parseDate, fmtDate: fmtDate, daysAgo: daysAgo, maxDate: maxDate, todayUTC: todayUTC,
+    parseDate: parseDate, fmtDate: fmtDate, daysAgo: daysAgo, isNew: isNew, newTag: newTag, maxDate: maxDate, todayUTC: todayUTC,
     notLoaded: notLoaded, REASONS: REASONS, ROLES: ROLES, STATUS: STATUS,
     stackBar: stackBar, legend: legend, shortName: shortName, byNewest: byNewest, SIG: SIG, sigType: sigType, topSignalType: topSignalType, sigTag: sigTag, setFooterDate: setFooterDate
   };

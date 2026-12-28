@@ -89,7 +89,7 @@
     },
     "evidence": {
       "data_match": "58% egocentric human video in Praxis-1 mid-training, multi-camera robot episodes and human-graded rollouts; minus 4 because their thesis keeps collected data small.",
-      "why_now": "Praxis-1 open release (Nov 11), Meta ExecuTorch port (Nov 25) and Head of Robotics saying field lessons feed back into the model; but no data or robotics job open today.",
+      "why_now": "Praxis-1 open release (Nov 11), Meta ExecuTorch port (Nov 25) and Head of Robotics saying field lessons feed back into the model; but no data or robotics job open on Dec 28.",
       "proof": "Archetype AI story (70% productivity) and Data Labs egocentric benchmark (Nov 11); no generative video or world-model lab story.",
       "deal_size": "Evaluation panels plus egocentric collection plus platform for robot data, ARR up 4x in 2026; but the robotics group is small and core video is in-house.",
       "reach": "New York HQ; warm route through Standard Bots (Glen Cove, NY), a Praxis-1 partner whose CEO spoke at Long Horizon; robotics team city not public.",
@@ -524,7 +524,7 @@
     },
     "evidence": {
       "data_match": "Huge tracking and pose stream, but Hawk-Eye (Sony) runs the cameras and first-pass tracking; MLB's own models use tracking numbers, and a data operations team corrects tracking by hand.",
-      "why_now": "Biomechanist to evaluate markerless motion capture systems (MLB board, 2026-12-14). No ML or CV role among 47 open roles. Lockout since 2026-12-02 with talks paused to January.",
+      "why_now": "Biomechanist to evaluate markerless motion capture systems (MLB board, 2026-12-14). No ML or CV role among 47 open roles. Lockout since 2026-12-02; talks were paused to January when checked.",
       "proof": "Hudl story (10x faster tracking annotation) and the sports page FAQ on first-pass tracking; Pixellot, Spiideo and Veo logos.",
       "deal_size": "League office data operations and platform; the vendor owns most of the vision stack; budgets likely wait on a new labour deal.",
       "reach": "New York HQ and Secaucus, NJ operations; MIT Sloan Sports Analytics in Boston (Feb 2027).",

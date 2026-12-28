@@ -21,6 +21,28 @@
     function nameOf(id) { return byId[id] ? byId[id].name : id; }
     function acctUrl(id) { return E.page('account.html?a=' + encodeURIComponent(id)); }
 
+    /* ---------- since the research was finished: dated changes, newest first ---------- */
+    Promise.all([E.load('updates.json'), E.load('events.json')].concat(picks.map(function (p) { return E.load('signals/' + p + '.json'); }))).then(function (u) {
+      var since = E.fmtDate(E.C.RESEARCHED), today = E.todayUTC(), items = [], seen = {};
+      function add(x) { var k = x.url || x.title; if (seen[k]) return; seen[k] = 1; items.push(x); }
+      (u[0].ok && Array.isArray(u[0].data.items) ? u[0].data.items : []).forEach(add);
+      u.slice(2).forEach(function (r, i) { E.arr(r).filter(E.isNew).forEach(function (x) { add(Object.assign({ account: picks[i] }, x)); }); });
+      E.arr(u[1]).forEach(function (ev) {
+        var end = E.parseDate(ev.end || ev.start);
+        if (end && end < today && end > E.parseDate(E.C.RESEARCHED)) add({ date: ev.end || ev.start, title: ev.name + ' is over', detail: ev.outcome || '', type: 'event', url: ev.outcome_url || ev.url });
+      });
+      items = items.filter(function (x) { return !E.parseDate(x.date) || E.parseDate(x.date) <= today; }).sort(E.byNewest);
+      document.getElementById('since').innerHTML = items.length ?
+        '<h2>New since ' + since + '</h2><div class="card"><ul class="news since">' + items.map(function (x) {
+          var t = x.url ? '<a href="' + esc(E.safeUrl(x.url)) + '"' + (E.isExternal(x.url) ? ' rel="noopener"' : '') + '>' + esc(x.title) + '</a>' : esc(x.title);
+          return '<li><div class="nw-top"><span class="nw-d mono">' + (E.parseDate(x.date) ? E.fmtDate(x.date).replace(/, \d{4}$/, '') : 'Undated') + '</span>' +
+            (x.account ? '<b>' + esc(nameOf(x.account)) + '</b>' : '') + (x.type ? E.sigTag(x.type) : '') + '</div><div class="nw-t">' + t + '</div>' +
+            (x.detail ? '<div class="muted">' + esc(x.detail) + '</div>' : '') +
+            (x.changes ? '<div><b>What it changes:</b> ' + esc(x.changes) + '</div>' : '') + '</li>';
+        }).join('') + '</ul></div>' :
+        '<p class="muted since-none">Researched up to ' + since + '. Anything that happens after that is added here and marked New.</p>';
+    });
+
     Promise.all(picks.map(function (p) { return E.load('accounts/' + p + '.json'); })).then(function (ar) {
       var accts = {};
       ar.forEach(function (x, i) { if (x.ok && x.data) accts[picks[i]] = x.data; });

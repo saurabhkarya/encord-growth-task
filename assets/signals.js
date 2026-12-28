@@ -70,7 +70,7 @@
       function li(x) {
         var t = x.url ? '<a href="' + esc(E.safeUrl(x.url)) + '"' + (E.isExternal(x.url) ? ' rel="noopener"' : '') + '>' + esc(x.title) + '</a>' : esc(x.title);
         return '<li><div class="nw-top"><span class="nw-d mono">' + E.fmtDate(x.date).replace(/, \d{4}$/, '') + '</span>' + chip(x.account) +
-          (x.type ? E.sigTag(x.type) : '') + '</div><div class="nw-t">' + t + '</div></li>';
+          (x.type ? E.sigTag(x.type) : '') + E.newTag(x) + '</div><div class="nw-t">' + t + '</div></li>';
       }
       $('news').innerHTML = '<ul class="news">' + items.slice(0, 10).map(li).join('') + '</ul>' +
         (items.length > 10 ? '<details class="closed"><summary>' + (items.length - 10) + ' more</summary><ul class="news">' + items.slice(10).map(li).join('') + '</ul></details>' : '');

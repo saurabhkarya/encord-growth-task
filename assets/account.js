@@ -247,7 +247,7 @@
     function row(x) {
       return '<li><span class="date">' + (E.parseDate(x.date) ? E.fmtDate(x.date) : 'Undated') + '</span><span class="dot"></span><div>' +
         '<div class="t">' + esc(x.title || '') + '</div>' + (x.detail ? '<div class="d">' + esc(x.detail) + '</div>' : '') +
-        '<div class="m">' + E.sigTag(x.type) + (x.verified === false ? '<span class="tag tag-unverified">not verified</span>' : '') +
+        '<div class="m">' + E.sigTag(x.type) + E.newTag(x) + (x.verified === false ? '<span class="tag tag-unverified">not verified</span>' : '') +
         (x.url ? E.src(x.url, x.source || null) : '') + '</div></div></li>';
     }
   }

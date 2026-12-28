@@ -758,3 +758,8 @@ mark { background: var(--enc-lime-wash); color: var(--enc-ink); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* new since the research date */
+.since li:last-child { border-bottom: 0; }
+.since.news { border-top: 0; }
+.since-none { margin: 0; }

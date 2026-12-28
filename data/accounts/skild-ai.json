@@ -15,7 +15,7 @@
     "Their own blog names data quality control as their biggest data cost: three dollars of QC per dollar of collection. Curation and QA are what Encord's platform does.",
     "Same data mix Encord collects and labels: teleop, UMI grippers and egocentric video are all on encord.com/data-collection.",
     "Encord-REACH, Encord's production hand-tracking model for egocentric video, fixes left/right hand swaps that other models make 27% of the time on third-party data. Egocentric video is Skild's biggest data source by scale.",
-    "They run a growing in-house and contractor annotation operation in Bengaluru and are hiring a Data Collection Manager there now (posted 2026-12-18) who will track accepted data hours and first-pass acceptance rates.",
+    "They run a growing in-house and contractor annotation operation in Bengaluru and posted a Data Collection Manager job there on 2026-12-18, to track accepted data hours and first-pass acceptance rates.",
     "Deployments now feed data back: their Dec 9 post shows robots learning from their own failed picks in customer warehouses. More deployments mean more data to sort and check.",
     "Warm door: CEO Deepak Pathak gave the opening keynote at Encord's Long Horizon summit on 2026-10-20, and Skild's own post thanked Encord for the event."
   ],
@@ -90,7 +90,7 @@
       "order": 3,
       "role_type": "champion",
       "name": null,
-      "title": "Data collection and data operations lead, Bengaluru (Manager - Data Collection, open now)",
+      "title": "Data collection and data operations lead, Bengaluru (Manager - Data Collection, posted 2026-12-18)",
       "source_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008",
       "verified_date": "2026-12-21",
       "why": "Feels the pain daily: owns data quality, root-cause analysis on rejected data, accepted data hours and first-pass acceptance. A new hire in their first 90 days looks for tools."

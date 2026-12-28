@@ -145,8 +145,8 @@
   "risks": [
     "They may build it all: Polyphonic AI Lab was scoped to manage the full surgical data lifecycle, and the platform already runs on AWS, Databricks (Unity Catalog, Delta Sharing) and NVIDIA.",
     "Synthetic-first: robotics R&D trains on per-pixel labeled synthetic scenes, which could shrink the human labeling need. Counter: synthetic data still needs labeled real video to validate against.",
-    "No live annotation job post today: the AI Lab design and Principal AI Lead posts are closed, so the clearest build-or-buy signal is months old.",
-    "Leadership change: the MedTech Worldwide Chairman is retiring; from 2027-01-04 the Surgery chair reports to the CEO and joins the Executive Committee. Budgets may be reset in Q1.",
+    "No live annotation job post when checked on 2026-12-21: the AI Lab design and Principal AI Lead posts are closed, so the clearest build-or-buy signal is months old.",
+    "Leadership change: the MedTech Worldwide Chairman is retiring; {{2027-01-04|from 2027-01-04 the Surgery chair reports to the CEO and joins the Executive Committee|the Surgery chair was set to start reporting to the CEO and join the Executive Committee on 2027-01-04}}. Budgets may be reset in Q1.",
     "Long enterprise cycle: security, BAA, data-sharing contracts and vendor onboarding likely take 6+ months.",
     "Core team is in Santa Clara, so the New York seller co-sells with SF.",
     "AWS-heavy stack: a buyer may want to buy through AWS Marketplace; Encord's AWS listing is not verified."

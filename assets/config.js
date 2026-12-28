@@ -7,6 +7,10 @@
   window.ENC_CONFIG = {
     DATA_DIR: SAMPLE ? 'data-sample' : 'data',
     SAMPLE: SAMPLE,
+    // The research was finished on this day. Anything added or dated after it is marked "New".
+    RESEARCHED: '2026-12-28',
+    // ?on=2027-01-12 shows the site as it will read on that day. For checking only.
+    ON: /^\d{4}-\d{2}-\d{2}$/.test(params.get('on') || '') ? params.get('on') : '',
     // The three chosen accounts, in the order used when companies.json gives no "pick" status.
     PICKS: SAMPLE ? ['sample-robotics', 'example-meddevices', 'demo-video-labs'] : ['skild-ai', 'jnj-medtech', 'norfolk-southern'],
     // Rubric weights from the grading lens (section e). They add to 100.
