@@ -1,0 +1,234 @@
+{
+  "slug": "jnj-medtech",
+  "name": "Johnson & Johnson MedTech (Polyphonic)",
+  "one_line": "J&J's surgical data and AI ecosystem: 60 Abu Dhabi operating rooms now stream video into it, the new OTTAVA robot feeds it from day one, and J&J says the video will be curated and labeled.",
+  "hq": "New Brunswick, NJ (J&J). Polyphonic engineering and AI, and Robotics & Digital R&D, sit in Santa Clara, CA.",
+  "east_coast_sites": [
+    "New Brunswick, NJ: J&J headquarters (all J&J press releases, e.g. jnj.com, 2026-12-14)",
+    "Raritan, NJ: Surgery R&D and J&J MedTech digital teams; Director, Data & AI Platforms (DePuy Synthes) posted here 2026-11-05 (jj.wd5.myworkdayjobs.com, R-106627, seen via search index, not opened)",
+    "Boston, MA: DePuy Synthes Navigation R&D AI/ML role posted 2026-11-09 (Workday R-108708, seen via search index, not opened)",
+    "Cincinnati, OH and New York, NY: listed as example locations for the Polyphonic AI Lab design role (Built In mirror; post removed 2026-05-06)",
+    "Not on the East Coast: the core Polyphonic AI team and the robotics R&D teams are in Santa Clara, CA (careers.jnj.com R-111363, posted 2026-11-23)"
+  ],
+  "what_they_build": "Polyphonic is an open, device-agnostic digital ecosystem for the operating room. An edge device in the hospital captures and de-identifies surgical video, robot telemetry, device logs and EHR signals, then cloud pipelines (AWS, Databricks) curate datasets for surgical AI models. It connects J&J's MONARCH and OTTAVA robots and non-J&J devices.",
+  "data_they_work_with": "Long surgical video (endoscopic, laparoscopic and room video), robot kinematics and telemetry, audio from OTTAVA, device logs and EHR outcomes. J&J says one minute of HD surgical video holds 25 times the data of a CT scan (AWS blog, 2026-06-15). 60 operating rooms across four Abu Dhabi providers are connected (Khaleej Times, 2026-10-22), and J&J says that video will be 'curated, labeled' into a governed infrastructure (J&J MedTech press release, 2026-05-21). Robotics R&D also makes synthetic surgical scenes with NVIDIA Isaac Sim and a J&J-trained Cosmos Transfer model (NVIDIA GTC, Mar 2026). Total hours of video: not public.",
+  "why_fit": [
+    "Data match: long surgical video plus robot data at network scale is the data Encord's /surgical-video/ page is built for, with FDA-style traceability and VPC deployment.",
+    "J&J has said in its own press release that the Abu Dhabi video will be curated and labeled. Someone has to do that work, with clinicians, at scale, across hospitals.",
+    "OTTAVA is now commercial (first install announced 2026-11-19) and curates case data from day one, so the stream of new video and edge cases grows each month.",
+    "The engineering head publicly frames the hard problem as proving what happened to data at each step. Encord's label history and Label Sets (freeze the exact labels behind each training run) speak directly to that.",
+    "Leaders keep saying they will not do it alone (Polyphonic President, Oct 2026; robotics president, Nov 2026). Partnering is their stated model, with AWS, NVIDIA and Databricks already in.",
+    "Expansion room: Polyphonic, Robotics & Digital R&D (MONARCH, OTTAVA), DePuy Synthes navigation AI and J&J Vision all build vision models. One win can travel.",
+    "Brand: a Fortune 500 medtech logo would anchor Encord's healthcare vertical, where Encord already has public surgical video proof."
+  ],
+  "encord_proof": {
+    "story": "King's College London (surgical endoscopy video), backed by MMI (robotic microsurgery company)",
+    "url": "https://encord.com/customers/kings-college-london-customer-story/",
+    "numbers": "KCL: 6.4x faster video annotation than CVAT; 16x better labeling efficiency for the most senior clinician; model development cut from 1 year to 2 months (story page-data, custom date 2025-09-22; also on /surgical-video/, seen 2026-12-21). MMI (story dated 2026-03-05): Encord used daily for annotation, review and curation of multi-source microsurgery video; no numbers published.",
+    "why_it_transfers": "Same data (long surgical video) and the same cost problem (senior clinicians are the scarce labelers). MMI shows a surgical robot company running its computer vision data pipeline on Encord. Where it does not transfer: KCL is an academic study on a public polyp dataset (Hyper-Kvasir), not a regulated multi-hospital network, and MMI is far smaller than J&J. Encord has no public story at J&J's scale or with Databricks-centred governance."
+  },
+  "their_words": [
+    {
+      "text": "Raw data is value-add; measuring and owning that value is the unsolved part.",
+      "who": "Shan Jegatheeswaran",
+      "title": "President, Polyphonic, J&J MedTech",
+      "url": "https://www.medicaldesignandoutsourcing.com/johnson-and-johnson-sees-opportunity-in-surgical-intelligence/",
+      "date": "2026-10-06",
+      "is_quote": false
+    },
+    {
+      "text": "It's not going to be done by J&J alone.",
+      "who": "Shan Jegatheeswaran",
+      "title": "President, Polyphonic, J&J MedTech",
+      "url": "https://www.medicaldesignandoutsourcing.com/johnson-and-johnson-sees-opportunity-in-surgical-intelligence/",
+      "date": "2026-10-06",
+      "is_quote": true
+    },
+    {
+      "text": "Data moves from hospital to regional cloud to agents and data scientists, and nothing yet shows, at every step, what changed and whether it was allowed. (Third-party summary of a talk.)",
+      "who": "Nikhil Gulati",
+      "title": "Global Head, Engineering & AI, Polyphonic, J&J",
+      "url": "https://promptlyput.com/b/no-one-can-show-what-happened-to-data-at-each-step-9rk8zy",
+      "date": "2026-06-23",
+      "is_quote": false
+    },
+    {
+      "text": "Procedures contribute video and multimodal data that will be curated, labeled and fed into a governed infrastructure.",
+      "who": "J&J MedTech press release",
+      "title": "Abu Dhabi intelligent OR network",
+      "url": "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-johnson-advances-creation-of-global-intelligent-or-network-in-collaboration-with-department-of-health-abu-dhabi/",
+      "date": "2026-05-21",
+      "is_quote": false
+    },
+    {
+      "text": "OTTAVA gives the ability to curate data, metrics and metadata from day one, and it is open to other devices.",
+      "who": "Neda Cvijetic",
+      "title": "Global Head of Robotics & Digital R&D, J&J MedTech",
+      "url": "https://www.medicaldesignandoutsourcing.com/jnj-robotics-rd-ottava-folding-arms-soothing-sounds-and-haptics-capability/",
+      "date": "2026-07-31",
+      "is_quote": false
+    },
+    {
+      "text": "A lot of OR data just sits unused today; J&J will rely more on outside partners to turn it into insight.",
+      "who": "Rocco De Bernardis",
+      "title": "Worldwide President, Soft-tissue Robotic & Digital Surgery, J&J",
+      "url": "https://www.mddionline.com/robotics/smaller-smarter-automated-inside-j-j-s-bet-to-disrupt-the-da-vinci-era-of-surgical-robotics",
+      "date": "2026-11-02",
+      "is_quote": false
+    },
+    {
+      "text": "The Polyphonic flywheel captures multimodal data, curates de-identified datasets and speeds up model development.",
+      "who": "Daniel Carchedi and Alexandre Hennen (as reported by AWS)",
+      "title": "Global Head of Partnerships and Alliances; Global Head of Design, Polyphonic",
+      "url": "https://aws.amazon.com/blogs/industries/highlights-from-the-2026-aws-life-sciences-symposium-medtech-track/",
+      "date": "2026-06-15",
+      "is_quote": false
+    }
+  ],
+  "buying_map": [
+    {
+      "order": 1,
+      "role_type": "champion",
+      "name": "Nikhil Gulati",
+      "title": "Global Head, Engineering & AI, Polyphonic (owns AI and data platform engineering and surgical data science)",
+      "source_url": "https://ccsummit2026.sched.com/speaker/ngulati4",
+      "verified_date": "2026-12-21",
+      "why": "Owns the platform where a build-or-buy call on labeling sits, and talks in public about proving what happened to data at each step. Title shown on the Confidential Computing Summit programme (panel 2026-06-23) and his LinkedIn (indexed 2026-12-15)."
+    },
+    {
+      "order": 2,
+      "role_type": "evaluator",
+      "name": "Hugang Ren",
+      "title": "Director of Applied AI, J&J MedTech",
+      "source_url": "https://linkedin.com/in/hugangren",
+      "verified_date": "2026-12-21",
+      "why": "Closest named person to the daily model-building work, so the likely hands-on evaluator of a pilot. LinkedIn only (profile indexed 2026-12-11); no talk or paper found."
+    },
+    {
+      "order": 3,
+      "role_type": "champion",
+      "name": "Neda Cvijetic",
+      "title": "Global Head of Robotics & Digital R&D, MedTech, Johnson & Johnson",
+      "source_url": "https://www.jnj.com/innovation/inside-ottava-robotic-surgical-system-development",
+      "verified_date": "2026-12-21",
+      "why": "Second door: her teams build the vision models for OTTAVA and MONARCH and already mix real video with synthetic, per-pixel labeled scenes. Ex-NVIDIA, so the NVIDIA Cosmos link is a natural opener. Title on jnj.com, 2026-10-08."
+    },
+    {
+      "order": 4,
+      "role_type": "evaluator",
+      "name": "Raymond Fryrear II, M.D.",
+      "title": "Vice President and Chief Scientific Officer, Polyphonic",
+      "source_url": "https://www.jnj.com/innovation/ai-surgery-innovations-polyphonic-fund-2026-awardees/",
+      "verified_date": "2026-12-21",
+      "why": "Clinical voice on label standards: wants every case turned into shared knowledge 'in a standardized manner'. Will judge whether clinician labeling workflows are credible. Title on jnj.com, 2026-07-23."
+    },
+    {
+      "order": 5,
+      "role_type": "signer",
+      "name": "Shan Jegatheeswaran",
+      "title": "President, Polyphonic, MedTech, Johnson & Johnson",
+      "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-showcase-the-future-of-surgical-intelligence-at-abu-dhabi-future-health-summit-2026",
+      "verified_date": "2026-12-21",
+      "why": "Runs Polyphonic and says it will not be done by J&J alone. Brought in through the seller once a pilot exists. Title in J&J press release, 2026-10-20."
+    },
+    {
+      "order": 6,
+      "role_type": "blocker",
+      "name": null,
+      "title": "Polyphonic privacy, cybersecurity, quality and AI contracting reviewers",
+      "source_url": "https://www.medicaldesignandoutsourcing.com/johnson-and-johnson-sees-opportunity-in-surgical-intelligence/",
+      "verified_date": "2026-12-21",
+      "why": "Data-sharing contracts, cyber and regulatory review gate every outside data partner; the President says much of his team's time goes on contract innovation. Pre-empt with Encord's VPC deployment, BAA, SOC 2 Type II and audit trail. No named person verified."
+    }
+  ],
+  "first_move": "To Nikhil Gulati: you said nobody can yet show what happened to surgical data at each step. We will run a two-week provenance test on a public surgical video set inside your own AWS account: every label carries who made it, who reviewed it, how disagreements were settled, and which frozen label set trained which model. You get a step-by-step audit record you do not have today, plus the KCL clinician speed numbers to compare against your own.",
+  "risks": [
+    "They may build it all: Polyphonic AI Lab was scoped to manage the full surgical data lifecycle, and the platform already runs on AWS, Databricks (Unity Catalog, Delta Sharing) and NVIDIA.",
+    "Synthetic-first: robotics R&D trains on per-pixel labeled synthetic scenes, which could shrink the human labeling need. Counter: synthetic data still needs labeled real video to validate against.",
+    "No live annotation job post today: the AI Lab design and Principal AI Lead posts are closed, so the clearest build-or-buy signal is months old.",
+    "Leadership change: the MedTech Worldwide Chairman is retiring; from 2027-01-04 the Surgery chair reports to the CEO and joins the Executive Committee. Budgets may be reset in Q1.",
+    "Long enterprise cycle: security, BAA, data-sharing contracts and vendor onboarding likely take 6+ months.",
+    "Core team is in Santa Clara, so the New York seller co-sells with SF.",
+    "AWS-heavy stack: a buyer may want to buy through AWS Marketplace; Encord's AWS listing is not verified."
+  ],
+  "scores": {
+    "data_match": 24,
+    "why_now": 15,
+    "proof": 12,
+    "deal_size": 15,
+    "reach": 10,
+    "brand": 10
+  },
+  "evidence": {
+    "data_match": "Surgical video, robot telemetry and audio from 60 connected Abu Dhabi ORs and the new OTTAVA robot; J&J says the video will be curated and labeled (press release 2026-05-21).",
+    "why_now": "Five dated signals in 90 days (Abu Dhabi live 10-22, OTTAVA first install 11-19, Sr Principal MLOps post 11-23, MONARCH urology launch 12-09, MedTech leadership change 12-14), but no live annotation job post, so not full marks.",
+    "proof": "KCL surgical endoscopy story (6.4x vs CVAT, 16x clinician efficiency) and MMI surgical robotics story; no proof at J&J's enterprise scale.",
+    "deal_size": "Several buying teams (Polyphonic, Robotics & Digital R&D, DePuy navigation, Vision), platform plus clinical annotators, and a multi-hospital network that J&J calls the first node of a global one.",
+    "reach": "J&J HQ and Raritan R&D are in New Jersey, but the AI and robotics teams are in Santa Clara; warm paths are shared partners (NVIDIA, AWS, Databricks), not people.",
+    "brand": "Top-50 Fortune 500 medtech; a win would anchor Encord's healthcare vertical and pull in Medtronic, Philips and other OEM lookalikes."
+  },
+  "open_questions": [
+    "Which labeling tool, if any, does Polyphonic or robotics R&D use today? Nothing public names one.",
+    "Did Polyphonic AI Lab get built in-house after the 2026 hiring, or is it still being scoped?",
+    "Who owns clinical annotation operations now?",
+    "Does Encord already have any J&J relationship not shown on its site (for example through NVIDIA, AWS or past events)? Ask Encord in week one.",
+    "Is Encord listed on AWS Marketplace, and can it deploy into a Databricks-governed AWS account?"
+  ],
+  "last_checked": "2026-12-21",
+  "opening_steps": [
+    {
+      "n": 1,
+      "action": "Ask NVIDIA's medtech team, a partner both sides name in public, for an intro.",
+      "target": "Nikhil Gulati",
+      "target_title": "Global Head, Engineering & AI, Polyphonic (owns AI and data platform engineering and surgical data science)",
+      "channel": "Email",
+      "timing": "Week 1",
+      "outcome": "Intro to Nikhil Gulati"
+    },
+    {
+      "n": 2,
+      "action": "Open with his own point: nobody can yet show what happened to surgical data at each step. Offer a two-week provenance test on a public surgical video set.",
+      "target": "Nikhil Gulati",
+      "target_title": "Global Head, Engineering & AI, Polyphonic (owns AI and data platform engineering and surgical data science)",
+      "channel": "Email",
+      "timing": "Week 2",
+      "outcome": "Yes to the test, and a hands-on evaluator"
+    },
+    {
+      "n": 3,
+      "action": "Run the test in J&J's own AWS account. Record who made each label, who reviewed it and how disagreements were settled.",
+      "target": "Hugang Ren",
+      "target_title": "Director of Applied AI, J&J MedTech",
+      "channel": "LinkedIn",
+      "timing": "Weeks 3 to 5",
+      "outcome": "A full audit record, next to the KCL clinician speed numbers"
+    },
+    {
+      "n": 4,
+      "action": "Hand over the label record from the test, mapped to the FDA draft guidance.",
+      "target": null,
+      "target_title": "Polyphonic privacy, cybersecurity, quality and AI contracting reviewers",
+      "channel": "Email",
+      "timing": "Week 6",
+      "outcome": "Their list of security and contract requirements"
+    },
+    {
+      "n": 5,
+      "action": "Open the second door: check synthetic scenes against labeled real video.",
+      "target": "Neda Cvijetic",
+      "target_title": "Global Head of Robotics & Digital R&D, MedTech, Johnson & Johnson",
+      "channel": "Event",
+      "timing": "NVIDIA GTC, Mar 15 to 18",
+      "outcome": "A robotics use case to test next"
+    },
+    {
+      "n": 6,
+      "action": "Bring the results to the President, through Nikhil Gulati and the seller.",
+      "target": "Shan Jegatheeswaran",
+      "target_title": "President, Polyphonic, MedTech, Johnson & Johnson",
+      "channel": "Email",
+      "timing": "After the results",
+      "outcome": "A sponsor for a paid rollout"
+    }
+  ]
+}

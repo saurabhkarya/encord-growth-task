@@ -1,0 +1,234 @@
+[
+  {
+    "story": {
+      "name": "Pickle Robot",
+      "url": "https://encord.com/customers/pickle-robot/",
+      "vertical": "Robotics",
+      "proof_line": "60% faster model iteration, 15% better grasping accuracy, 30% better annotation accuracy."
+    },
+    "lookalikes": [
+      {
+        "name": "Skild AI",
+        "hq": "Pittsburgh, PA",
+        "why_similar": "Trains robot manipulation models and spends more on data QA than on collection, the same review-and-filter job.",
+        "signal": {
+          "text": "Hiring Manager, Data Collection in Bangalore",
+          "date": "2026-12-18",
+          "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008"
+        },
+        "company_id": "skild-ai"
+      },
+      {
+        "name": "Apptronik",
+        "hq": "Austin, TX",
+        "why_similar": "Humanoid maker turning teleop recordings into training sets at its own data site.",
+        "signal": {
+          "text": "Hiring Staff TPM to own the Data Engine",
+          "date": "2026-11-18",
+          "url": "https://boards.greenhouse.io/apptronik/jobs/6264796004"
+        },
+        "company_id": "apptronik"
+      },
+      {
+        "name": "Runway",
+        "hq": "New York, NY",
+        "why_similar": "Its Praxis-1 robot model is shown on pick, place and box tasks, Pickle's task family.",
+        "signal": {
+          "text": "Praxis-1 open-weight robot model released",
+          "date": "2026-11-11",
+          "url": "https://runway.com/research/praxis-1-video-pretraining-to-robot-control"
+        },
+        "company_id": "runway"
+      }
+    ]
+  },
+  {
+    "story": {
+      "name": "Forterra",
+      "url": "https://encord.com/customers/forterra/",
+      "vertical": "Defense autonomy",
+      "proof_line": "50% faster model iteration and 10x more real-world data into models."
+    },
+    "lookalikes": [
+      {
+        "name": "Torc Robotics",
+        "hq": "Blacksburg, VA",
+        "why_similar": "Ground autonomy on camera, LiDAR and radar, with safety-critical edge cases.",
+        "signal": {
+          "text": "re:Invent talk on auto-labeling and curating petabytes of sensor data",
+          "date": "2026-12-13",
+          "url": "https://www.youtube.com/watch?v=NJnXvbTnUnM"
+        },
+        "company_id": "torc-robotics"
+      },
+      {
+        "name": "Saronic",
+        "hq": "Austin, TX",
+        "why_similar": "Defense autonomy with multi-sensor perception, at sea instead of on land.",
+        "signal": {
+          "text": "Began a 90-day Army logistics mission with Marauder",
+          "date": "2026-12-16",
+          "url": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/"
+        },
+        "company_id": "saronic"
+      },
+      {
+        "name": "Motional",
+        "hq": "Boston, MA",
+        "why_similar": "Driverless vehicles on LiDAR, radar and camera, now hiring to manage annotation.",
+        "signal": {
+          "text": "Data Annotation Manager role posted",
+          "date": "2026-11-05",
+          "url": "https://motional.com/open-positions/?gh_jid=8196371003"
+        },
+        "company_id": "motional"
+      }
+    ]
+  },
+  {
+    "story": {
+      "name": "UVeye",
+      "url": "https://encord.com/customers/uveye-case-study/",
+      "vertical": "Vehicle inspection",
+      "proof_line": "20 to 30% better annotation rate, with labeling issues found earlier."
+    },
+    "lookalikes": [
+      {
+        "name": "Norfolk Southern",
+        "hq": "Atlanta, GA",
+        "why_similar": "Photographs moving railcars to find rare, safety-critical defects, with models it builds itself.",
+        "signal": {
+          "text": "New wheel inspection system, about 55 images per wheel",
+          "date": "2026-12-15",
+          "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/putting-technology-to-work--a-year-of-innovation"
+        },
+        "company_id": "norfolk-southern"
+      }
+    ]
+  },
+  {
+    "story": {
+      "name": "King's College London",
+      "url": "https://encord.com/customers/kings-college-london-customer-story/",
+      "vertical": "Healthcare and surgical video",
+      "proof_line": "6.4x faster video annotation than CVAT, 16x clinician labeling efficiency, model time from 1 year to 2 months."
+    },
+    "lookalikes": [
+      {
+        "name": "Johnson & Johnson MedTech (Polyphonic)",
+        "hq": "New Brunswick, NJ",
+        "why_similar": "Long surgical video labeled by expensive clinical experts, at network scale.",
+        "signal": {
+          "text": "Hiring Sr Principal MLOps Engineer for surgical robotics",
+          "date": "2026-11-23",
+          "url": "https://www.careers.jnj.com/en/jobs/r-111363/sr-principal-mlops-engineer/"
+        },
+        "company_id": "jnj-medtech"
+      },
+      {
+        "name": "Medtronic (Touch Surgery, Hugo)",
+        "hq": "Minneapolis, MN",
+        "why_similar": "600,000+ hours of surgical video and in-house annotators labeling it.",
+        "signal": {
+          "text": "Investor Day: 600,000+ hours of surgical video",
+          "date": "2026-12-11",
+          "url": "https://stockanalysis.com/stocks/mdt/transcripts/824707-investor-day-2026/"
+        },
+        "company_id": "medtronic"
+      },
+      {
+        "name": "Olympus (Odin Vision)",
+        "hq": "Center Valley, PA (US HQ, not verified); model team in London",
+        "why_similar": "Colonoscopy AI on endoscopy video, the same data as the KCL polyp work.",
+        "signal": {
+          "text": "CADDIE colonoscopy AI cleared by FDA (K260133)",
+          "date": "2026-09-12",
+          "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260133"
+        }
+      }
+    ]
+  },
+  {
+    "story": {
+      "name": "UiPath",
+      "url": "https://encord.com/customers/uipath/",
+      "vertical": "Enterprise documents",
+      "proof_line": "10x dataset growth, near 99% table-extraction accuracy, 4x lower error rate."
+    },
+    "lookalikes": [
+      {
+        "name": "The Hartford",
+        "hq": "Hartford, CT",
+        "why_similar": "Runs an in-house document processing team next to its image AI work.",
+        "signal": {
+          "text": "Hiring Sr. Applied AI Data Scientist for multimodal AI",
+          "date": "2026-12-03",
+          "url": "https://www.jointhehartford.com/job/7790/sr-applied-ai-data-scientist-data-science-and-analytics-us-ct-hartford/"
+        },
+        "company_id": "the-hartford"
+      },
+      {
+        "name": "Bloomberg",
+        "hq": "New York, NY",
+        "why_similar": "Document AI teams at volume; building its own annotation platform, so the pitch is replace-or-extend.",
+        "signal": {
+          "text": "Annotation Platform team lead profile describes the in-house build",
+          "date": "2026-11-12",
+          "url": "https://linkedin.com/in/yanwen-qi-73848b7"
+        }
+      },
+      {
+        "name": "IBM Research (Granite)",
+        "hq": "Yorktown Heights, NY",
+        "why_similar": "Trains vision models on real and synthetic documents.",
+        "signal": {
+          "text": "Granite 4.1 models released",
+          "date": "2026-04-29",
+          "url": "https://research.ibm.com/blog/granite-4-1-ai-foundation-models"
+        }
+      }
+    ]
+  },
+  {
+    "story": {
+      "name": "Hudl",
+      "url": "https://encord.com/customers/hudl/",
+      "vertical": "Sports video",
+      "proof_line": "10x faster tracking annotation and 40% less review time on ice hockey video."
+    },
+    "lookalikes": [
+      {
+        "name": "Major League Baseball (league office)",
+        "hq": "New York, NY",
+        "why_similar": "Builds pose and tracking models on game video and corrects tracking output by hand.",
+        "signal": {
+          "text": "Biomechanist role for markerless motion capture",
+          "date": "2026-12-14",
+          "url": "https://www.mlb.com/careers/jobs/league?gh_jid=8477190"
+        },
+        "company_id": "mlb"
+      },
+      {
+        "name": "PGA TOUR",
+        "hq": "Ponte Vedra Beach, FL",
+        "why_similar": "Multi-camera tracking on 150+ 4K cameras, being rewritten for 2027.",
+        "signal": {
+          "text": "SVP Golf Technology says the tracker will be rewritten",
+          "date": "2026-12-15",
+          "url": "https://www.constellationr.com/insights/news/pga-tour-eyes-cpus-over-gpus-golf-ball-tracking-system"
+        },
+        "company_id": "pga-tour"
+      },
+      {
+        "name": "New York Mets",
+        "hq": "Queens, NY",
+        "why_similar": "A club building its own AI next to performance technology; an early, smaller lookalike (the new role is generative AI, not vision).",
+        "signal": {
+          "text": "Applied AI Engineer role posted",
+          "date": "2026-10-06",
+          "url": "https://blogs.fangraphs.com/instagraphs/job-posting-new-york-mets-applied-ai-engineer-2/"
+        }
+      }
+    ]
+  }
+]

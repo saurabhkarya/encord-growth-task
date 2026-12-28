@@ -1,0 +1,136 @@
+{
+  "_meta": {
+    "updated": "2026-12-28",
+    "strength_key": {
+      "one step": "A named public link exists to this person or to someone who can introduce them (for example a speaker at Encord's Long Horizon summit)",
+      "two steps": "Both sides publicly name the same partner (for example NVIDIA Cosmos), so the partner's team can introduce",
+      "cold": "No public link; the route is a public opening (an event, talk or post)"
+    }
+  },
+  "jnj-medtech": [
+    {
+      "person": "Nikhil Gulati",
+      "title": "Global Head, Engineering & AI, Polyphonic",
+      "strength": "two steps",
+      "route": "Shared partner NVIDIA: NVIDIA is speeding up AI across Polyphonic (Healthcare Digital, Dec 2026), and Encord runs NVIDIA Cosmos models natively and did synthetic data work with NVIDIA. Ask NVIDIA's medtech team for the intro. Open with his own point that no one can yet show what happened to surgical data at each step.",
+      "channel": "Email",
+      "mutual_count": null
+    },
+    {
+      "person": "Hugang Ren",
+      "title": "Director of Applied AI, J&J MedTech",
+      "strength": "cold",
+      "route": "No public link. Comes in through Nikhil Gulati once he agrees to the two-week provenance test.",
+      "channel": "LinkedIn",
+      "mutual_count": null
+    },
+    {
+      "person": "Neda Cvijetic",
+      "title": "Global Head of Robotics & Digital R&D, MedTech",
+      "strength": "two steps",
+      "route": "Shared partner NVIDIA: at GTC 2026 she showed J&J training its own Cosmos Transfer model on Isaac Sim scenes, and Encord runs Cosmos natively. Ask NVIDIA for the intro and pitch checking synthetic scenes against labeled real video. Next shared room: NVIDIA GTC, Mar 15 to 18, 2027, where Encord has hosted events before.",
+      "channel": "Event",
+      "mutual_count": null
+    },
+    {
+      "person": "Raymond Fryrear II, M.D.",
+      "title": "Vice President and Chief Scientific Officer, Polyphonic",
+      "strength": "cold",
+      "route": "Public opening: SRS. J&J unveiled OTTAVA at SRS 2026, and Encord hosted a surgical AI dinner timed to it. Invite him to Encord's SRS 2027 dinner (Rome, Jun 23 to 27) or the SAGES 2027 equivalent (Las Vegas, Apr 6 to 9).",
+      "channel": "Event",
+      "mutual_count": null
+    },
+    {
+      "person": "Shan Jegatheeswaran",
+      "title": "President, Polyphonic, MedTech",
+      "strength": "cold",
+      "route": "No public link. J&J management gives a fireside chat at J.P. Morgan Healthcare (Jan 11, 2027). He comes in last, through Nikhil Gulati, once the test has results.",
+      "channel": "Event",
+      "mutual_count": null
+    },
+    {
+      "person": "Privacy, cybersecurity, quality and AI contracting reviewers",
+      "title": "Polyphonic review team (not named)",
+      "strength": "cold",
+      "route": "No public link. Bring the label provenance record from the test, mapped to the FDA draft guidance on documenting who annotated and how disagreements were settled.",
+      "channel": "Email",
+      "mutual_count": null
+    }
+  ],
+  "skild-ai": [
+    {
+      "person": "Abhinav Gupta",
+      "title": "Co-founder and President",
+      "strength": "one step",
+      "route": "Intro from his co-founder Deepak Pathak, who gave the opening keynote at Encord's Long Horizon summit (Oct 20, 2026). Open with Skild's own number: three dollars of checking for every dollar of collecting.",
+      "channel": "Email",
+      "mutual_count": null
+    },
+    {
+      "person": "Data annotation and labelling tooling owner (not named)",
+      "title": "Technical Product Manager, Data Annotation & Labelling seat",
+      "strength": "cold",
+      "route": "Name not public. Ask Abhinav Gupta who owns this once the sample test is agreed.",
+      "channel": "LinkedIn",
+      "mutual_count": null
+    },
+    {
+      "person": "Data collection and data operations lead, Bengaluru (not named)",
+      "title": "Manager, Data Collection (open role)",
+      "strength": "cold",
+      "route": "The seat is still being hired (updated Dec 18, 2026). Watch the role and reach the new hire in their first month.",
+      "channel": "LinkedIn",
+      "mutual_count": null
+    },
+    {
+      "person": "Deepak Pathak",
+      "title": "Co-founder and CEO",
+      "strength": "one step",
+      "route": "Encord's Long Horizon opening keynote speaker (Oct 20, 2026). Whoever at Encord owns that speaker relationship thanks him and asks for an intro to Abhinav Gupta.",
+      "channel": "Email",
+      "mutual_count": null
+    },
+    {
+      "person": "ML training and data infrastructure lead (not named)",
+      "title": "Owner of in-house labeling tools and Cosmos Curator use",
+      "strength": "two steps",
+      "route": "Shared partner NVIDIA: NVIDIA invests in Skild and Skild uses Cosmos Curator, and Encord runs Cosmos models natively. Position Encord next to Curator, not against it. Meet at NVIDIA GTC, Mar 15 to 18, 2027.",
+      "channel": "Event",
+      "mutual_count": null
+    }
+  ],
+  "norfolk-southern": [
+    {
+      "person": "Aashis K.",
+      "title": "Sr. Computer Vision Scientist",
+      "strength": "cold",
+      "route": "No public link. Open with the labeling chart, then the UVeye story.",
+      "channel": "LinkedIn",
+      "mutual_count": null
+    },
+    {
+      "person": "Akshay Chauhan",
+      "title": "Sr. Director Analytics (Digital and Technology)",
+      "strength": "cold",
+      "route": "No public link. Comes in once the computer vision team has seen the chart.",
+      "channel": "Email",
+      "mutual_count": null
+    },
+    {
+      "person": "Mabby Amouie",
+      "title": "Chief Data & AI Officer",
+      "strength": "cold",
+      "route": "Public opening: the Atlanta chief data officer community, which meets for dinner on Mar 25, 2027.",
+      "channel": "Event",
+      "mutual_count": null
+    },
+    {
+      "person": "Anil Bhatt",
+      "title": "EVP and Chief Information and Digital Officer",
+      "strength": "cold",
+      "route": "No public link. Public openings: the Railway Age interview (Jul 22, 2026) and the year in review (Dec 15, 2026).",
+      "channel": "Email",
+      "mutual_count": null
+    }
+  ]
+}

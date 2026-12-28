@@ -1,0 +1,24 @@
+{
+  "verified_ids": [
+    "abridge",
+    "jnj-medtech",
+    "mlb",
+    "norfolk-southern",
+    "runway",
+    "skild-ai",
+    "the-hartford",
+    "torc-robotics"
+  ],
+  "judgement_calls": [
+    {
+      "pick": "norfolk-southern",
+      "over": "torc-robotics",
+      "reason": "Torc scores higher, but it would be a second robotics pick. Norfolk Southern opens a new vertical, and its team is in Atlanta."
+    },
+    {
+      "pick": "jnj-medtech",
+      "over": "medtronic",
+      "reason": "Medtronic's video AI team is in London. J&J is based in New Jersey and is still building its surgical video platform."
+    }
+  ]
+}

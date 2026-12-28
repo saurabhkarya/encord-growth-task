@@ -1,0 +1,762 @@
+[
+  {
+    "id": "jnj-medtech",
+    "name": "Johnson & Johnson MedTech (Polyphonic)",
+    "lane": "Healthcare",
+    "hq": "New Brunswick, NJ (J&J). Polyphonic engineering and AI, and Robotics & Digital R&D, sit in Santa Clara, CA.",
+    "east_coast": true,
+    "one_line": "Building its own surgical data and AI platform now, so the build-or-buy call is open.",
+    "status": "pick",
+    "scores": {
+      "data_match": 24,
+      "why_now": 15,
+      "proof": 12,
+      "deal_size": 15,
+      "reach": 10,
+      "brand": 10
+    },
+    "evidence": {
+      "data_match": "Surgical video, robot telemetry and audio from 60 connected Abu Dhabi ORs and the new OTTAVA robot; J&J says the video will be curated and labeled (press release 2026-05-21).",
+      "why_now": "Five dated signals in 90 days (Abu Dhabi live 10-22, OTTAVA first install 11-19, Sr Principal MLOps post 11-23, MONARCH urology launch 12-09, MedTech leadership change 12-14), but no live annotation job post, so not full marks.",
+      "proof": "KCL surgical endoscopy story (6.4x vs CVAT, 16x clinician efficiency) and MMI surgical robotics story; no proof at J&J's enterprise scale.",
+      "deal_size": "Several buying teams (Polyphonic, Robotics & Digital R&D, DePuy navigation, Vision), platform plus clinical annotators, and a multi-hospital network that J&J calls the first node of a global one.",
+      "reach": "J&J HQ and Raritan R&D are in New Jersey, but the AI and robotics teams are in Santa Clara; warm paths are shared partners (NVIDIA, AWS, Databricks), not people.",
+      "brand": "Top-50 Fortune 500 medtech; a win would anchor Encord's healthcare vertical and pull in Medtronic, Philips and other OEM lookalikes."
+    },
+    "top_signal": {
+      "text": "Sr Principal MLOps Engineer, Auris Health (Santa Clara)",
+      "date": "2026-11-23",
+      "url": "https://www.careers.jnj.com/en/jobs/r-111363/sr-principal-mlops-engineer/",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "King's College London",
+      "url": "https://encord.com/customers/kings-college-london-customer-story/"
+    },
+    "pocket": "New Jersey & Philadelphia"
+  },
+  {
+    "id": "skild-ai",
+    "name": "Skild AI",
+    "lane": "Physical AI",
+    "hq": "Pittsburgh, PA (East Liberty). Other offices: San Mateo, CA and Bengaluru, India.",
+    "east_coast": true,
+    "one_line": "Robot foundation model company that spends three times more on data quality than on collection.",
+    "status": "pick",
+    "scores": {
+      "data_match": 25,
+      "why_now": 17,
+      "proof": 12,
+      "deal_size": 15,
+      "reach": 11,
+      "brand": 10
+    },
+    "evidence": {
+      "data_match": "Teleop, UMI, egocentric video and simulation at up to 100,000 hours, every data point screened for precision and annotation fidelity (S1 blog, 2026-08-18).",
+      "why_now": "Data Collection Manager posted 2026-12-18; deployment-learning post 2026-12-09; Gupta data interview 2026-12-11. No post naming a tool or a vendor change, so not full marks.",
+      "proof": "Pickle Robot (manipulation, audit and rejection pain) and Archetype AI (physical AI foundation model) are live stories; no Encord story yet at foundation-model scale across many robot bodies.",
+      "deal_size": "$100M ARR and 60+ customers (2026-09-10), three sites, four data sources, and a need for platform plus collection and annotation services.",
+      "reach": "Pittsburgh HQ and LaGuardia deployment are East Coast, and the CEO opened Long Horizon; but most data operations staff are in Bengaluru and San Mateo.",
+      "brand": "Valued above $14B (Series C, 2026-01-14) and backed by SoftBank, NVIDIA and Bezos: a logo every robotics founder knows."
+    },
+    "top_signal": {
+      "text": "Hiring Manager - Data Collection (Bengaluru)",
+      "date": "2026-12-18",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Archetype AI",
+      "url": "https://encord.com/customers/archetype-ai/"
+    },
+    "pocket": "Pittsburgh"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "lane": "Frontier AI",
+    "hq": "New York, NY",
+    "east_coast": true,
+    "one_line": "NYC video and world-model lab moving into robots; needs egocentric, robot and human-rating data.",
+    "status": "shortlist",
+    "scores": {
+      "data_match": 21,
+      "why_now": 13,
+      "proof": 11,
+      "deal_size": 11,
+      "reach": 12,
+      "brand": 9
+    },
+    "evidence": {
+      "data_match": "58% egocentric human video in Praxis-1 mid-training, multi-camera robot episodes and human-graded rollouts; minus 4 because their thesis keeps collected data small.",
+      "why_now": "Praxis-1 open release (Nov 11), Meta ExecuTorch port (Nov 25) and Head of Robotics saying field lessons feed back into the model; but no data or robotics job open today.",
+      "proof": "Archetype AI story (70% productivity) and Data Labs egocentric benchmark (Nov 11); no generative video or world-model lab story.",
+      "deal_size": "Evaluation panels plus egocentric collection plus platform for robot data, ARR up 4x in 2026; but the robotics group is small and core video is in-house.",
+      "reach": "New York HQ; warm route through Standard Bots (Glen Cove, NY), a Praxis-1 partner whose CEO spoke at Long Horizon; robotics team city not public.",
+      "brand": "Best-known New York AI video lab, 70M+ users; would anchor a world-models-in-New York cluster."
+    },
+    "top_signal": {
+      "text": "Praxis-1 open-weight robot model released, pre-trained on video",
+      "date": "2026-11-11",
+      "url": "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
+      "type": "launch"
+    },
+    "lookalike_story": {
+      "name": "Archetype AI",
+      "url": "https://encord.com/customers/archetype-ai/"
+    },
+    "pocket": "New York"
+  },
+  {
+    "id": "medtronic",
+    "name": "Medtronic (Touch Surgery, Hugo)",
+    "lane": "Healthcare",
+    "hq": "Minneapolis, MN (operational); Hugo robotics in North Haven, CT; video AI team in London",
+    "east_coast": true,
+    "one_line": "Biggest surgical video library in the research, labeled by in-house annotators.",
+    "status": "shortlist",
+    "scores": {
+      "data_match": 25,
+      "why_now": 19,
+      "proof": 14,
+      "deal_size": 14,
+      "reach": 8,
+      "brand": 9
+    },
+    "evidence": {
+      "data_match": "Well over 600,000 hours of surgical video; Touch Surgery in 1,500+ ORs; in-house annotators label video.",
+      "why_now": "Investor Day and robotics portfolio (Dec 11); Data Annotator posted Nov 20 and Dec 3, no longer in its public job search on Dec 28; robotics data engineer Oct 23.",
+      "proof": "KCL endoscopy (6.4x faster video annotation) and Encord's surgical FAQ on making in-house surgeons faster; MMI robot story.",
+      "deal_size": "Each new Hugo indication needs new labeled video; platform across Touch Surgery, Hugo and Aide.",
+      "reach": "Central-time HQ and a Connecticut robotics site, but the video AI buyer is in London; no warm path found.",
+      "brand": "Huge medtech name, though not on the US Fortune 500."
+    },
+    "top_signal": {
+      "text": "Investor Day: 600,000+ hours of surgical video and next-gen real-time AI compute",
+      "date": "2026-12-11",
+      "url": "https://stockanalysis.com/stocks/mdt/transcripts/824707-investor-day-2026/",
+      "type": "news"
+    },
+    "lookalike_story": {
+      "name": "King's College London",
+      "url": "https://encord.com/customers/kings-college-london-customer-story/"
+    },
+    "pocket": "Central & other"
+  },
+  {
+    "id": "torc-robotics",
+    "name": "Torc Robotics",
+    "lane": "Physical AI",
+    "hq": "Blacksburg, VA (AI and data team mainly in Ann Arbor, MI; annotation in Montreal; ops hub Fort Worth, TX)",
+    "east_coast": true,
+    "one_line": "Daimler's driverless truck unit, with petabytes of sensor data and a manual labeling team.",
+    "status": "shortlist",
+    "scores": {
+      "data_match": 24,
+      "why_now": 17,
+      "proof": 12,
+      "deal_size": 12,
+      "reach": 14,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "Camera, LiDAR and radar at about 9 TB per truck-hour and 100+ PB storage (Torc blog, 2026-09-30); per-epoch training data up from 4 TB to 40 TB (re:Invent talk, 2026-12-12).",
+      "why_now": "Manager, Annotation (2026-11-18) and Data Annotator I (2026-10-26) live on Torc's own Greenhouse board; Tracking ML post asks for labeling pipelines (2026-12-15); re:Invent data talk (2026-12-14). No outside tool or vendor change named, so not full marks.",
+      "proof": "Forterra ground autonomy story (50% faster model iteration) and Woven by Toyota logo; no trucking story.",
+      "deal_size": "900+ staff, Daimler-backed, paid freight from 2027; but an in-house annotation platform, auto-labeling and a Canadian annotator team cap the platform share.",
+      "reach": "Data org in Ann Arbor, MI (Eastern time), annotators work Eastern hours, ML Ops director in New York, HQ in Virginia, CEO spoke at Long Horizon.",
+      "brand": "Daimler Truck logo; would open AV trucking, where Encord has no story."
+    },
+    "top_signal": {
+      "text": "Hiring Manager, Annotation (fixed term) to run the annotator team",
+      "date": "2026-11-18",
+      "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8934588002",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Forterra",
+      "url": "https://encord.com/customers/forterra/"
+    },
+    "pocket": "DC, Virginia & Maryland"
+  },
+  {
+    "id": "apptronik",
+    "name": "Apptronik",
+    "lane": "Physical AI",
+    "hq": "Austin, TX",
+    "east_coast": false,
+    "one_line": "Humanoid maker that opened a 90,000 sq ft data collection site and is staffing its data engine.",
+    "status": "shortlist",
+    "scores": {
+      "data_match": 23,
+      "why_now": 19,
+      "proof": 12,
+      "deal_size": 12,
+      "reach": 9,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "Robot Park teleop data site (~90,000 sq ft, growing to 120,000+); MLOps team turns teleop recordings into datasets.",
+      "why_now": "Staff TPM to own the Data Engine (Nov 18), MLOps engineers (Dec 10), GXO letter of intent and CEO interview (Nov).",
+      "proof": "Pickle Robot and Weave Robotics stories; Agility humanoid logo.",
+      "deal_size": "About $935M raised; home-grown tooling signals; but data feeds a Google DeepMind research partnership.",
+      "reach": "Austin is central time; no warm path found; some AI leaders in Sunnyvale.",
+      "brand": "A humanoid logo; strengthens the humanoid cluster."
+    },
+    "top_signal": {
+      "text": "Hiring Staff TPM, Physical AI, to own the Data Engine",
+      "date": "2026-11-18",
+      "url": "https://boards.greenhouse.io/apptronik/jobs/6264796004",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Pickle Robot",
+      "url": "https://encord.com/customers/pickle-robot/"
+    },
+    "pocket": "Central & other"
+  },
+  {
+    "id": "abridge",
+    "name": "Abridge",
+    "lane": "Frontier AI",
+    "hq": "San Francisco, CA (offices in New York and Pittsburgh; 24 of 35 open roles in SF)",
+    "east_coast": true,
+    "one_line": "Clinical voice AI leader that says it will rebuild its human data system and run vendor bake-offs.",
+    "status": "shortlist",
+    "scores": {
+      "data_match": 19,
+      "why_now": 20,
+      "proof": 10,
+      "deal_size": 12,
+      "reach": 9,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "Own clinical speech and language models on 120M+ encounters a year in 28+ languages (tech blog 2026-10-25; press 2026-11-16); audio and text, not video.",
+      "why_now": "Human Data Manager live on Ashby since 2026-12-09: rebuild human data from scratch and run vendor bake-offs; new Director of Eval and Model Training (Nov 2026); foundation model PM (2026-11-13) and ML hire (2026-12-18).",
+      "proof": "Yutori evaluation program and HMS/MGH clinical credibility; no clinical speech story.",
+      "deal_size": "Human data is called a core growing line item, but the evals and curation platform is built in-house, so spend is mostly clinician labor.",
+      "reach": "HQ and every data buyer in San Francisco; New York holds research and platform leaders only; no warm path found.",
+      "brand": "Best in KLAS ambient AI 2025 and 2026; would open clinical voice AI."
+    },
+    "top_signal": {
+      "text": "Human Data Manager role: rebuild the human data system and run vendor bake-offs",
+      "date": "2026-12-09",
+      "url": "https://jobs.ashbyhq.com/Abridge/1fe05984-e1cf-41d7-bd4f-571064daf361",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Yutori",
+      "url": "https://encord.com/customers/yutori/"
+    },
+    "pocket": "Pittsburgh"
+  },
+  {
+    "id": "motional",
+    "name": "Motional",
+    "lane": "Physical AI",
+    "hq": "Boston, MA (testing in Pittsburgh)",
+    "east_coast": true,
+    "one_line": "Robotaxi company that went driverless in Las Vegas and is hiring an annotation manager.",
+    "status": "watch",
+    "scores": {
+      "data_match": 24,
+      "why_now": 18,
+      "proof": 10,
+      "deal_size": 9,
+      "reach": 11,
+      "brand": 7
+    },
+    "evidence": {
+      "data_match": "LiDAR, radar and camera data for a driverless robotaxi fleet.",
+      "why_now": "Fully driverless on Uber in Las Vegas (Dec 2); Data Annotation Manager posted (Nov 5).",
+      "proof": "Automotus story and Woven by Toyota logo; no robotaxi story.",
+      "deal_size": "Already runs its own annotation org, labeling APIs and vendors; cash-constrained per TechCrunch.",
+      "reach": "Boston HQ; no warm path found.",
+      "brand": "Known AV brand, Hyundai-backed."
+    },
+    "top_signal": {
+      "text": "Fully driverless robotaxi rides on Uber in Las Vegas",
+      "date": "2026-12-02",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "type": "launch"
+    },
+    "lookalike_story": {
+      "name": "Automotus",
+      "url": "https://encord.com/customers/automotus-customer-story/"
+    },
+    "pocket": "Boston"
+  },
+  {
+    "id": "saronic",
+    "name": "Saronic",
+    "lane": "Physical AI",
+    "hq": "Austin, TX (yards in Louisiana)",
+    "east_coast": false,
+    "one_line": "Autonomous ship maker; the closest match to Encord's Forterra defense story.",
+    "status": "watch",
+    "scores": {
+      "data_match": 21,
+      "why_now": 14,
+      "proof": 14,
+      "deal_size": 13,
+      "reach": 9,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "Tests produce terabytes of maritime sensor data so vision models can tell vessels apart.",
+      "why_now": "$1.75B round (Nov 24) and an Army logistics mission (Dec 16); no data or annotation job in the window.",
+      "proof": "Forterra is a direct fit (defense autonomy, multi-sensor, 50% faster iteration); Encord has a defense page.",
+      "deal_size": "$9.25B valuation, 1,400 staff, Navy and Army programs; heavy defense security review.",
+      "reach": "Austin is central time; no warm path found.",
+      "brand": "A defense autonomy logo next to Forterra."
+    },
+    "top_signal": {
+      "text": "Began a 90-day Army logistics mission with its Marauder vessel",
+      "date": "2026-12-16",
+      "url": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+      "type": "news"
+    },
+    "lookalike_story": {
+      "name": "Forterra",
+      "url": "https://encord.com/customers/forterra/"
+    },
+    "pocket": "Central & other"
+  },
+  {
+    "id": "aidoc",
+    "name": "Aidoc",
+    "lane": "Healthcare",
+    "hq": "New York, NY and Tel Aviv",
+    "east_coast": true,
+    "one_line": "CT triage AI on its own foundation model; treats ground truth as core IP.",
+    "status": "watch",
+    "scores": {
+      "data_match": 24,
+      "why_now": 17,
+      "proof": 11,
+      "deal_size": 9,
+      "reach": 11,
+      "brand": 7
+    },
+    "evidence": {
+      "data_match": "About 100 million scans behind its CARE foundation model; about 30 part-time radiologists label in-house.",
+      "why_now": "Director of Clinical Ops for FDA data collection (Dec 17); R&D chief podcast on ground truth (Dec 16); Aidoc Open in NYC (Oct 20 to 21).",
+      "proof": "Viz.ai story is the same market, but Viz.ai is a direct competitor.",
+      "deal_size": "Ground truth is done in-house in Israel; best angle is adjudication tooling, not services.",
+      "reach": "NYC co-HQ, but R&D is in Israel; no warm path found.",
+      "brand": "Well-known radiology AI name."
+    },
+    "top_signal": {
+      "text": "Hiring Director of Clinical Operations for FDA data collection",
+      "date": "2026-12-17",
+      "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5082774101",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Viz.ai",
+      "url": "https://encord.com/customers/viz-customer-story/"
+    },
+    "pocket": "New York"
+  },
+  {
+    "id": "siemens-healthineers",
+    "name": "Siemens Healthineers",
+    "lane": "Healthcare",
+    "hq": "Erlangen, Germany (Digital Technology & Innovation hub in Princeton, NJ)",
+    "east_coast": true,
+    "one_line": "Imaging OEM with a Princeton AI hub hiring foundation AI scientists who run annotation.",
+    "status": "watch",
+    "scores": {
+      "data_match": 22,
+      "why_now": 16,
+      "proof": 10,
+      "deal_size": 11,
+      "reach": 12,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "Imaging AI across modalities; neuro AI roles coordinate data collection and annotation.",
+      "why_now": "Foundation AI Research Scientist, Princeton (Dec 17); Neuroclinical AI scientist (Oct 28).",
+      "proof": "DICOM page with Mayo and Cedars logos; no imaging OEM story.",
+      "deal_size": "Very large, but it patents its own clinician-in-the-loop labeling methods, a sign of mature in-house tools.",
+      "reach": "Princeton hub is about an hour from Manhattan.",
+      "brand": "Global imaging brand."
+    },
+    "top_signal": {
+      "text": "Foundation AI Research Scientist role posted in Princeton",
+      "date": "2026-12-17",
+      "url": "https://careers.siemens-healthineers.com/global/en/job/R-29578/Foundation-AI-Research-Scientist",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Viz.ai",
+      "url": "https://encord.com/customers/viz-customer-story/"
+    },
+    "pocket": "New Jersey & Philadelphia"
+  },
+  {
+    "id": "the-hartford",
+    "name": "The Hartford",
+    "lane": "Enterprise",
+    "hq": "Hartford, CT",
+    "east_coast": true,
+    "one_line": "Insurer with in-house image, document and synthetic data AI teams.",
+    "status": "watch",
+    "scores": {
+      "data_match": 17,
+      "why_now": 10,
+      "proof": 13,
+      "deal_size": 11,
+      "reach": 14,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "Claim documents (OCR and extraction) shown in job posts; image, fraud-media and aerial teams shown only on a LinkedIn profile; auto damage photos are read by Tractable, a bought tool (2021).",
+      "why_now": "Data and AI moved under the CIO, effective 2026-11-02 (Business Insurance, 2026-10-14). The live Sr. Applied AI Data Scientist post (2026-12-03) is GenAI underwriting, and the computer vision role has closed.",
+      "proof": "Tractable story (claim photos, and already The Hartford's vendor), UiPath documents, AXA logo.",
+      "deal_size": "Fortune 500 carrier with claims, underwriting and fraud teams; vision budget looks small and GenAI-led; model-risk review is slow.",
+      "reach": "HQ two hours from New York; claims AI head in the New York area (LinkedIn only); Tractable is a warm reference.",
+      "brand": "First named US carrier for Encord; opens insurance beyond AXA."
+    },
+    "top_signal": {
+      "text": "Data and AI folded into Technology under CIO Shekar Pannala, effective Nov 2",
+      "date": "2026-10-14",
+      "url": "https://www.businessinsurance.com/the-hartford-combines-data-ai-and-technology-operations/",
+      "type": "people"
+    },
+    "lookalike_story": {
+      "name": "Tractable",
+      "url": "https://encord.com/customers/multimodal-ai-for-insurance-tractable/"
+    },
+    "buyer_location": "Hartford, CT and New York metro (Eastern time); image team lead in St. Louis (LinkedIn only)",
+    "pocket": "Hartford"
+  },
+  {
+    "id": "astrazeneca",
+    "name": "AstraZeneca",
+    "lane": "Healthcare",
+    "hq": "Cambridge, UK (US: Gaithersburg, MD; Waltham and Cambridge, MA)",
+    "east_coast": true,
+    "one_line": "Pharma building regulated pathology AI and buying outside annotation.",
+    "status": "watch",
+    "scores": {
+      "data_match": 20,
+      "why_now": 17,
+      "proof": 8,
+      "deal_size": 13,
+      "reach": 11,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "AI on pathology slides for patient selection, some as regulated diagnostic products; works with annotation partners.",
+      "why_now": "Gaithersburg imaging hub scientist (Dec 3), Director AI Diagnostics updated (Dec 12), AI Pathologist role (Nov 6).",
+      "proof": "No pharma or pathology story on encord.com.",
+      "deal_size": "Several regulated programs; already buys outside labeling.",
+      "reach": "Maryland and Massachusetts sites; most pathology work sits in Munich; no warm path verified.",
+      "brand": "Would open pharma, a big New Jersey and Boston buyer pool."
+    },
+    "top_signal": {
+      "text": "Sr. Scientist role overseeing slide digitization in the US imaging hub",
+      "date": "2026-12-03",
+      "url": "https://careers.astrazeneca.com/job/gaithersburg/sr-scientist-haem-tm-pathology/7684/104090583408",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Harvard Medical School / MGH",
+      "url": "https://encord.com/customers/harvard-medical-school-mgh-customer-story/"
+    },
+    "pocket": "DC, Virginia & Maryland"
+  },
+  {
+    "id": "norfolk-southern",
+    "name": "Norfolk Southern",
+    "lane": "Enterprise",
+    "hq": "Atlanta, GA",
+    "east_coast": true,
+    "one_line": "Freight railroad running its own AI on millions of railcar and track images.",
+    "status": "pick",
+    "scores": {
+      "data_match": 24,
+      "why_now": 12,
+      "proof": 11,
+      "deal_size": 12,
+      "reach": 11,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "About 1,000 images per railcar at 11 portals, plus wheel and track systems; 92 car-inspection and 39 track-inspection models built in house and continuously retrained (Railway Age, 2026-07-22).",
+      "why_now": "Year-in-review post adds a wheel inspection system and grows track-inspection locomotives to 31 (NS, 2026-12-15). No computer vision job found on NS's board (Dec 28) and the merger decision is mid-2027 or later, so not full marks.",
+      "proof": "UVeye (inspection of moving vehicles, 20 to 30% better annotation rate) and Zeitview (infrastructure inspection); no rail story.",
+      "deal_size": "131 models across car, wheel and track inspection; a merged railroad would be far larger. A strong build culture caps the platform share.",
+      "reach": "Data science and CV team in Atlanta (Eastern time); no warm path found.",
+      "brand": "First Class I railroad for Encord; opens rail and industrial inspection."
+    },
+    "top_signal": {
+      "text": "Year in review: new wheel inspection system, inspection portals scan over 75% of traffic, track-inspection locomotives up to 31",
+      "date": "2026-12-15",
+      "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/putting-technology-to-work--a-year-of-innovation",
+      "type": "news"
+    },
+    "lookalike_story": {
+      "name": "UVeye",
+      "url": "https://encord.com/customers/uveye-case-study/"
+    },
+    "buyer_location": "Atlanta, GA (Eastern time)",
+    "pocket": "Southeast",
+    "short_name": "Norfolk Southern"
+  },
+  {
+    "id": "mlb",
+    "name": "Major League Baseball (league office)",
+    "lane": "Enterprise",
+    "hq": "New York, NY",
+    "east_coast": true,
+    "one_line": "League office that builds its own pose and tracking models and corrects tracking data by hand.",
+    "status": "watch",
+    "scores": {
+      "data_match": 15,
+      "why_now": 7,
+      "proof": 13,
+      "deal_size": 9,
+      "reach": 14,
+      "brand": 9
+    },
+    "evidence": {
+      "data_match": "Huge tracking and pose stream, but Hawk-Eye (Sony) runs the cameras and first-pass tracking; MLB's own models use tracking numbers, and a data operations team corrects tracking by hand.",
+      "why_now": "Biomechanist to evaluate markerless motion capture systems (MLB board, 2026-12-14). No ML or CV role among 47 open roles. Lockout since 2026-12-02 with talks paused to January.",
+      "proof": "Hudl story (10x faster tracking annotation) and the sports page FAQ on first-pass tracking; Pixellot, Spiideo and Veo logos.",
+      "deal_size": "League office data operations and platform; the vendor owns most of the vision stack; budgets likely wait on a new labour deal.",
+      "reach": "New York HQ and Secaucus, NJ operations; MIT Sloan Sports Analytics in Boston (Feb 2027).",
+      "brand": "A top New York sports logo."
+    },
+    "top_signal": {
+      "text": "Hiring a Biomechanist to evaluate markerless motion capture systems for the Baseball Data Platform",
+      "date": "2026-12-14",
+      "url": "https://www.mlb.com/careers/jobs/league?gh_jid=8477190",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Hudl",
+      "url": "https://encord.com/customers/hudl/"
+    },
+    "buyer_location": "New York, NY and Secaucus, NJ (Eastern time)",
+    "pocket": "New York"
+  },
+  {
+    "id": "general-intuition",
+    "name": "General Intuition",
+    "lane": "Frontier AI",
+    "hq": "New York, NY (R&D floor)",
+    "east_coast": true,
+    "one_line": "World-model lab trained on gameplay video, moving to robots and drones.",
+    "status": "watch",
+    "scores": {
+      "data_match": 18,
+      "why_now": 15,
+      "proof": 11,
+      "deal_size": 9,
+      "reach": 14,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "Hundreds of millions of hours of gameplay video with action labels; real-world robot data need is minutes today.",
+      "why_now": "$220M at $6.2B (Sep 29); CEO on Encord's Long Horizon speaker list (Oct).",
+      "proof": "Yutori action-level trajectory labeling; Archetype for world models.",
+      "deal_size": "Owns its data source and runs its own gamer labeling platform (Nerve), which limits services.",
+      "reach": "NYC R&D and the CEO already spoke at Encord's summit.",
+      "brand": "Hot world-model name."
+    },
+    "top_signal": {
+      "text": "Closed $220M at a $6.2B valuation",
+      "date": "2026-09-29",
+      "url": "https://siliconangle.com/2026/09/29/world-model-startup-general-intuition-closes-220m-investment/",
+      "type": "funding"
+    },
+    "lookalike_story": {
+      "name": "Yutori",
+      "url": "https://encord.com/customers/yutori/"
+    },
+    "pocket": "New York"
+  },
+  {
+    "id": "pga-tour",
+    "name": "PGA TOUR",
+    "lane": "Enterprise",
+    "hq": "Ponte Vedra Beach, FL",
+    "east_coast": true,
+    "one_line": "Golf tour running ShotLink, 150+ 4K cameras plus radar and computer vision.",
+    "status": "watch",
+    "scores": {
+      "data_match": 17,
+      "why_now": 17,
+      "proof": 12,
+      "deal_size": 10,
+      "reach": 10,
+      "brand": 7
+    },
+    "evidence": {
+      "data_match": "ShotLink: 150+ 4K cameras, radar and CV, 53 million data points per event; models may be AWS's or Trackman's.",
+      "why_now": "Ball tracker to be rewritten for 2027 (Dec 15); AWS smart-camera showcase (Dec 3).",
+      "proof": "Hudl plus Pixellot and Veo sports logos.",
+      "deal_size": "One tour, one tracking system; AWS is the official AI provider.",
+      "reach": "Florida, East Coast; no warm path found.",
+      "brand": "Recognisable sports brand."
+    },
+    "top_signal": {
+      "text": "SVP Golf Technology says the ball tracker will be rewritten for 2027",
+      "date": "2026-12-15",
+      "url": "https://www.constellationr.com/insights/news/pga-tour-eyes-cpus-over-gpus-golf-ball-tracking-system",
+      "type": "news"
+    },
+    "lookalike_story": {
+      "name": "Hudl",
+      "url": "https://encord.com/customers/hudl/"
+    },
+    "pocket": "Southeast"
+  },
+  {
+    "id": "travelers",
+    "name": "Travelers",
+    "lane": "Enterprise",
+    "hq": "Hartford, CT / New York, NY",
+    "east_coast": true,
+    "one_line": "Insurer with a big in-house AI group; vision use case less visible than Hartford's.",
+    "status": "watch",
+    "scores": {
+      "data_match": 17,
+      "why_now": 15,
+      "proof": 11,
+      "deal_size": 11,
+      "reach": 12,
+      "brand": 7
+    },
+    "evidence": {
+      "data_match": "Machine vision and golden-set creation in claim research; voice agent for first notice of loss (call audio).",
+      "why_now": "Staff Data Scientist, Claim Research (Oct 19); AVP Data Science, Enterprise AI Platforms (Nov 3).",
+      "proof": "Tractable claims story and Encord's voice AI page.",
+      "deal_size": "Large carrier; labeling setup not verified.",
+      "reach": "Hartford and NYC; people move between Hartford and Travelers.",
+      "brand": "Big insurance name."
+    },
+    "top_signal": {
+      "text": "Staff Data Scientist, Claim Research: machine vision and golden sets",
+      "date": "2026-10-19",
+      "url": "https://travelers.wd5.myworkdayjobs.com/en-US/External/job/Staff-Data-Scientist_R-53080",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Tractable",
+      "url": "https://encord.com/customers/multimodal-ai-for-insurance-tractable/"
+    },
+    "pocket": "Hartford"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "lane": "Frontier AI",
+    "hq": "London and New York",
+    "east_coast": true,
+    "one_line": "Voice and music model lab with a huge audio data need and in-house freelance pools.",
+    "status": "watch",
+    "scores": {
+      "data_match": 20,
+      "why_now": 14,
+      "proof": 8,
+      "deal_size": 11,
+      "reach": 11,
+      "brand": 9
+    },
+    "evidence": {
+      "data_match": "Voice, speech recognition and music models; industry- and region-specific model versions planned.",
+      "why_now": "Data Engineer (Dec 16), Research Engineer, Data Infrastructure (Oct 19), audiobook content ops (Dec 8).",
+      "proof": "Encord voice AI page only; no audio customer story.",
+      "deal_size": "Runs its own freelance specialist pools, which limits services.",
+      "reach": "NY office, but the data team is London-led; shares investor Wellington with Encord.",
+      "brand": "$11B voice AI leader."
+    },
+    "top_signal": {
+      "text": "Employee tender at $22B led by Wellington and T. Rowe Price",
+      "date": "2026-09-30",
+      "url": "https://elevenlabs.io/blog/tender-22bn",
+      "type": "funding"
+    },
+    "lookalike_story": {
+      "name": "UiPath",
+      "url": "https://encord.com/customers/uipath/"
+    },
+    "pocket": "New York"
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "lane": "Frontier AI",
+    "hq": "Cambridge, MA (NYC office)",
+    "east_coast": true,
+    "one_line": "Music model lab rebuilt on licensed music, moving into video.",
+    "status": "watch",
+    "scores": {
+      "data_match": 18,
+      "why_now": 15,
+      "proof": 7,
+      "deal_size": 10,
+      "reach": 11,
+      "brand": 8
+    },
+    "evidence": {
+      "data_match": "Music models rebuilt on licensed catalogs; v6 takes images and video as inputs.",
+      "why_now": "ML Scientist for data strategy and evaluation (Dec 8); AI Visuals roles in NYC (Dec 17, Dec 18).",
+      "proof": "Audio page only; no music customer story.",
+      "deal_size": "$300M ARR but no human data role posted.",
+      "reach": "Boston-area HQ and NYC office; no warm path found.",
+      "brand": "Known consumer AI brand."
+    },
+    "top_signal": {
+      "text": "Hiring Product Manager, Visuals / Video in NYC",
+      "date": "2026-12-17",
+      "url": "https://jobs.ashbyhq.com/suno",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Yutori",
+      "url": "https://encord.com/customers/yutori/"
+    },
+    "pocket": "Boston"
+  },
+  {
+    "id": "liberty-mutual",
+    "name": "Liberty Mutual",
+    "lane": "Enterprise",
+    "hq": "Boston, MA",
+    "east_coast": true,
+    "one_line": "Insurer training its own claims vision models; likely tied to Labelbox (not verified).",
+    "status": "watch",
+    "scores": {
+      "data_match": 21,
+      "why_now": 5,
+      "proof": 13,
+      "deal_size": 12,
+      "reach": 10,
+      "brand": 7
+    },
+    "evidence": {
+      "data_match": "Trains and evaluates claims CV models and keeps labeling guidelines and taxonomies; aerial imagery team.",
+      "why_now": "Vision jobs (Jul 17, Aug 18) and a new aerial imagery director (Sep) are older than 90 days. 5 points cut for likely Labelbox lock-in (search snippet only, not verified).",
+      "proof": "Tractable claims story.",
+      "deal_size": "Top-five US P&C carrier with several claims vision teams.",
+      "reach": "Boston HQ; no warm path found.",
+      "brand": "Big insurance name."
+    },
+    "top_signal": {
+      "text": "Assistant Director, Data Science: CV models, labeling guidelines and taxonomies",
+      "date": "2026-08-18",
+      "url": "https://simplify.jobs/p/0065018b-78fd-43d8-bdc5-d99e4ac5dff5/Assistant-Director",
+      "type": "job"
+    },
+    "lookalike_story": {
+      "name": "Tractable",
+      "url": "https://encord.com/customers/multimodal-ai-for-insurance-tractable/"
+    },
+    "pocket": "Boston"
+  }
+]

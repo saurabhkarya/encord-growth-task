@@ -1,0 +1,85 @@
+{
+ "updated": "2026-12-28T15:02:22-05:00",
+ "items": [
+  {
+   "date": "2026-12-18",
+   "account": "skild-ai",
+   "title": "Hiring Manager - Data Collection (Bengaluru)",
+   "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008",
+   "type": "job",
+   "origin": "signals"
+  },
+  {
+   "date": "2026-12-17",
+   "account": "skild-ai",
+   "title": "Loops of Steel: Steel 0.4.0 simulation release",
+   "url": "https://www.skild.ai/blogs/loops-of-steel",
+   "type": "paper",
+   "origin": "signals"
+  },
+  {
+   "date": "2026-12-15",
+   "account": "norfolk-southern",
+   "title": "New wheel inspection system, and train portals now scan over 75% of traffic",
+   "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/putting-technology-to-work--a-year-of-innovation",
+   "type": "launch",
+   "origin": "signals"
+  },
+  {
+   "date": "2026-12-15",
+   "account": "skild-ai",
+   "title": "ASSEMBLY magazine video features S1 learning tasks and recovering from mistakes",
+   "url": "https://www.assemblymag.com/articles/100658-video-what-happens-when-robots-learn-to-fix-their-own-mistakes",
+   "type": "news",
+   "origin": "signals"
+  },
+  {
+   "date": "2026-12-14",
+   "account": "jnj-medtech",
+   "title": "MedTech Worldwide Chairman Tim Schmid to retire; Surgery chair joins Executive Committee",
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-executive-committee-retirements-and-appointments",
+   "type": "people",
+   "origin": "signals"
+  },
+  {
+   "date": "2026-12-11",
+   "account": "skild-ai",
+   "title": "Abhinav Gupta on TNW Podcast: 60+ customers, robots at LaGuardia and Pittsburgh airports",
+   "url": "https://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast",
+   "type": "news",
+   "origin": "signals"
+  },
+  {
+   "date": "2026-12-11",
+   "account": "skild-ai",
+   "title": "Abhinav Gupta’s Skild AI is worth $14bn and has more than 60 customers",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcW1ydEhxM01LRS03c1RoeGNycDE2cVBjUGc3NVhSZEJvZUhya2dPUkxJeUVmQ0NSRlhHMUdfRU1oSkEtQmN5YnluMG9iZEdkRWg1Y2RseDRXRnI4NmNkLU9GTEhYczhZdk1pVW1WeXRERDl3RUZ3NFFLUUVlcHlOU1hGQmh1WU1aR1pXOXdB?oc=5",
+   "type": "news",
+   "origin": "feed"
+  },
+  {
+   "date": "2026-12-09",
+   "account": "skild-ai",
+   "title": "Self-Improvement in the Physical World (FlowDPG)",
+   "url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+   "type": "paper",
+   "origin": "signals"
+  },
+  {
+   "date": "2026-12-09",
+   "account": "skild-ai",
+   "title": "AirPods Assembly Success Rose From 64% to 92% in Skild AI Tests",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1hqTndTZXI1S0k0d1lyVFFwaGJfQ1B3RlBiZHJTdWoyVmYyQUQ0cEFWdlNXXzJOcnBqRzZla1lmOVdlWU1NU1B3YlJQRzlIWWlSXzA5YlVMaDZkNFFwQ2hxc2lNb2dFUW0xX3lFNUJzQ3FpNXBfcDJPZjRvNVp0WjB0MjZNSS1tOGxZ?oc=5",
+   "type": "news",
+   "origin": "feed"
+  },
+  {
+   "date": "2026-12-04",
+   "account": "norfolk-southern",
+   "title": "Merger review: environmental study scoping opens",
+   "url": "https://www.stb.gov/upns-eis-fd36873/schedule/",
+   "type": "news",
+   "origin": "signals"
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+[
+  {
+    "name": "CES 2027",
+    "start": "2027-01-06",
+    "end": "2027-01-09",
+    "city": "Las Vegas, NV",
+    "url": "https://www.ces.tech/",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "booth",
+      "source_url": "https://encord.com/ces-2027/",
+      "note": "Encord's page says it is sponsoring CES 2027, booth #10931, LVCC North Hall, with a meeting request form. Encord also ran a private dinner on the last night of CES 2026."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": "https://www.ces.tech/",
+        "note": "Not among the four CES 2027 keynote speakers. No 2027 exhibitor listing found."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": "https://www.ces.tech/",
+        "note": "No CES 2026 or 2027 booth or talk found."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "Encord's only confirmed 2027 event; book meetings with any account staff who come to Las Vegas."
+  },
+  {
+    "name": "45th J.P. Morgan Healthcare Conference",
+    "start": "2027-01-11",
+    "end": "2027-01-14",
+    "city": "San Francisco, CA",
+    "url": "https://www.jpmorgan.com/about-us/events-conferences/health-care-conference",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "No JPM week event on Encord's events page."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "speaking",
+        "who": "J&J management, fireside chat, Mon 2027-01-11 at 12:00 ET (no names given)",
+        "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference",
+        "note": "J&J press release dated 2026-12-09. Company-level session, not Polyphonic-specific."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Healthcare investor event; not a fit."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "J&J's leaders will be in San Francisco that week, a short drive from the Polyphonic AI team in Santa Clara."
+  },
+  {
+    "name": "NVIDIA GTC 2027",
+    "start": "2027-03-15",
+    "end": "2027-03-18",
+    "city": "San Jose, CA",
+    "url": "https://www.nvidia.com/gtc/",
+    "checked": "2026-12-21",
+    "strongest_overlap": true,
+    "encord": {
+      "status": "attended before",
+      "source_url": "https://encord.com/events/",
+      "note": "Encord's events list shows 'Encord at GTC', a GTC happy hour in San Jose (2026-03-18) and a post-GTC poker night in SF in 2026. Workshops on 2027-03-14, keynote 2027-03-15."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "likely",
+        "who": null,
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world",
+        "note": "NVIDIA's GTC 2026 robotics release (2026-03-16) says J&J MedTech uses Isaac Sim and Cosmos-based post-training workflows. J&J's 2024 NVIDIA surgery news was also unveiled at GTC."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "likely",
+        "who": null,
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world",
+        "note": "Named in NVIDIA's GTC 2026 robotics release (2026-03-16); NVIDIA is an investor and S1 is built on NVIDIA tools."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "Encord, J&J and Skild already show up here, and Polyphonic's AI team sits in Santa Clara next door."
+  },
+  {
+    "name": "Atlanta chief data officer community dinner (Gartner)",
+    "start": "2027-03-25",
+    "end": "2027-03-25",
+    "city": "Atlanta, GA",
+    "url": "https://www.evanta.com/cdao/atlanta/atlanta-cdao-inner-circle-10881",
+    "checked": "2026-12-28",
+    "strongest_overlap": true,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "Not on Encord's events list. The dinner is for the community's members, so ask about sponsor or guest rules first."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Not a fit."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Not a fit."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "likely",
+        "who": null,
+        "source_url": "https://www.evanta.com/cdao/atlanta",
+        "note": "Norfolk Southern's Chief Data & AI Officer is listed on the community's governing body. Attendance at this dinner is not confirmed."
+      }
+    ],
+    "why_it_matters": "The nearest room to Norfolk Southern's data leadership, in its home city."
+  },
+  {
+    "name": "HIMSS27 Global Health Conference & Exhibition",
+    "start": "2027-04-05",
+    "end": "2027-04-08",
+    "city": "Chicago, IL",
+    "url": "https://www.himssconference.com/about-the-venue",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "Not on Encord's events list."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No J&J MedTech or Polyphonic session found. HIMSS is a health IT show, not a surgery show."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Not a fit."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "Low priority for these three; it clashes with SAGES, which is the better J&J room."
+  },
+  {
+    "name": "SAGES 2027 Annual Meeting",
+    "start": "2027-04-06",
+    "end": "2027-04-09",
+    "city": "Las Vegas, NV",
+    "url": "https://www.sages.org/",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "Not on Encord's events list."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "likely",
+        "who": null,
+        "source_url": "https://www.jnj.com/media-center/press-releases/ethicon-endo-surgery-brings-hands-on-lab-training-experience-to-society-of-american-gastrointestinal-and-endoscopic-surgeons-sages-conference",
+        "note": "J&J's Ethicon brand has run hands-on labs at past SAGES meetings (older J&J release). No 2026 or 2027 exhibitor proof found."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Not a fit."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "The main US meeting for laparoscopic and GI surgeons, the people whose video Polyphonic captures; the nearest surgical room in the US before SRS."
+  },
+  {
+    "name": "IEEE ICRA 2027",
+    "start": "2027-05-24",
+    "end": "2027-05-28",
+    "city": "Seoul, South Korea",
+    "url": "https://2027.ieee-icra.org/",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "No ICRA event on Encord's 2026 list (it did CoRL 2026 and a Humanoids Summit Tokyo happy hour)."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No J&J robotics paper or booth found."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "likely",
+        "who": null,
+        "source_url": "https://encord.com/long-horizon/",
+        "note": "Skild's CEO is a former professor at CMU's Robotics Institute (Long Horizon bio) and ICRA is the main robotics research meeting. No 2027 programme yet; no 2026 Skild booth or talk found."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "Robotics researchers and Skild's hiring pool meet here; far from New York, so only worth it if Encord already sends a team."
+  },
+  {
+    "name": "ISBI 2027 (IEEE International Symposium on Biomedical Imaging)",
+    "start": "2027-05-25",
+    "end": "2027-05-28",
+    "city": "Lausanne, Switzerland",
+    "url": "https://biomedicalimaging.org/2027/",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "Not on Encord's events list."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No J&J paper or sponsor found."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Not a fit."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "Low priority: an academic imaging meeting; workshop papers are due 2027-01-26."
+  },
+  {
+    "name": "Railway Interchange 2027",
+    "start": "2027-05-25",
+    "end": "2027-05-27",
+    "city": "Indianapolis, IN",
+    "url": "https://railwayinterchange.org/about/",
+    "checked": "2026-12-28",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "Not on Encord's events list."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Not a fit."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Not a fit."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "likely",
+        "who": null,
+        "source_url": "https://trainsnews.com/railway-interchange-indianapolis-rail-trade-show",
+        "note": "The show is aimed at the big freight railroads. No Norfolk Southern speaker or booth found yet."
+      }
+    ],
+    "why_it_matters": "The main US rail trade show, with track and railcar inspection vendors in one place."
+  },
+  {
+    "name": "Robotics Summit & Expo 2027",
+    "start": "2027-06-02",
+    "end": "2027-06-03",
+    "city": "Boston, MA",
+    "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "Not on Encord's 2026 list. The speaker call closes 2026-12-30."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "The show has a healthcare robotics track; no J&J talk found."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": "https://www.roboticssummit.com/",
+        "note": "Not in the part of the 2026 speaker list I could read."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "The East Coast's biggest robotics show (organiser says 5,000+ attendees); Encord could still apply to speak by 2026-12-30."
+  },
+  {
+    "name": "NY Tech Week 2027 (a16z)",
+    "start": "2027-06-07",
+    "end": "2027-06-13",
+    "city": "New York, NY",
+    "url": "https://www.tech-week.com/",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "unknown",
+      "source_url": "https://encord.com/events/",
+      "note": "Encord opened its NYC office in Sep 2026 and ran AI After Hours NYC in Mar 2026; no Tech Week event listed. Host sign-ups for 2027 are not open yet."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "A week of open-door events in New York, where Encord opened its office in Sep 2026."
+  },
+  {
+    "name": "CVPR 2027",
+    "start": "2027-06-20",
+    "end": "2027-06-24",
+    "city": "Seattle, WA",
+    "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "checked": "2026-12-21",
+    "strongest_overlap": false,
+    "encord": {
+      "status": "attended before",
+      "source_url": "https://encord.com/cvpr-2026/",
+      "note": "Encord had a CVPR 2026 page, a leaders dinner (2026-06-06) and an arcade night in Denver. Workshops 06-20 to 06-21, main sessions 06-22 to 06-24."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "J&J has computer vision scientists in MONARCH R&D; no CVPR link found."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No CVPR link found."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "Encord's proven research-crowd event: the place to meet computer vision scientists rather than executives."
+  },
+  {
+    "name": "SRS 2027 Annual Meeting (Society of Robotic Surgery)",
+    "start": "2027-06-23",
+    "end": "2027-06-27",
+    "city": "Rome, Italy",
+    "url": "https://srobotics.org/annual-meeting/",
+    "checked": "2026-12-21",
+    "strongest_overlap": true,
+    "encord": {
+      "status": "attended before",
+      "source_url": "https://encord.com/events/",
+      "note": "Encord hosted 'Cutting Edge: Surgical AI Dinner' on 2026-07-22 in Florida, timed to SRS 2026 (event link named for SRS). Not shown as an SRS exhibitor."
+    },
+    "accounts": [
+      {
+        "slug": "jnj-medtech",
+        "status": "attended before",
+        "who": null,
+        "source_url": "https://www.medicaldesignandoutsourcing.com/jnj-robotics-rd-ottava-folding-arms-soothing-sounds-and-haptics-capability/",
+        "note": "J&J unveiled its OTTAVA robot at the July 2026 SRS meeting (MDO, 2026-07-31). Not on the 2027 partner logos served on the SRS page today."
+      },
+      {
+        "slug": "skild-ai",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "Not a fit."
+      },
+      {
+        "slug": "norfolk-southern",
+        "status": "unknown",
+        "who": null,
+        "source_url": null,
+        "note": "No link found."
+      }
+    ],
+    "why_it_matters": "J&J showed its new surgical robot here in 2026 and Encord already ran a surgical AI dinner at this meeting; a repeat dinner is the cleanest J&J room."
+  }
+]

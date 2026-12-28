@@ -1,0 +1,298 @@
+[
+  {
+    "name": "Boston Dynamics",
+    "lane": "Physical AI",
+    "reason_type": "current_customer",
+    "reason": "Encord's own EMG-1 press release names it among the companies Encord works with.",
+    "source_url": "https://www.prnewswire.com/news-releases/encord-releases-emg-1-the-largest-open-dataset-linking-muscle-signals-to-robotic-ai-development-302914344.html",
+    "source_date": "2026-10-20"
+  },
+  {
+    "name": "Mass General Brigham AI",
+    "lane": "Healthcare",
+    "reason_type": "current_customer",
+    "reason": "Harvard Medical School / MGH is already an Encord customer story, so this is expansion, not a new logo.",
+    "source_url": "https://encord.com/customers/harvard-medical-school-mgh-customer-story/",
+    "source_date": "2026-12-20"
+  },
+  {
+    "name": "TwelveLabs",
+    "lane": "Frontier AI",
+    "reason_type": "current_customer",
+    "reason": "Shown as an Encord logo on its New York page.",
+    "source_url": "https://encord.com/new-york/",
+    "source_date": "2026-12-20"
+  },
+  {
+    "name": "NFL",
+    "lane": "Enterprise",
+    "reason_type": "does_not_train_own_models",
+    "reason": "Its player-safety vision models are a joint effort with AWS, so AWS is as much the builder.",
+    "source_url": "https://www.nfl.com/playerhealthandsafety/equipment-and-innovation/aws-partnership/building-a-digital-athlete-using-ai-to-rewrite-the-playbook-on-nfl-player-safety",
+    "source_date": "2026-12-20"
+  },
+  {
+    "name": "NHL",
+    "lane": "Enterprise",
+    "reason_type": "does_not_train_own_models",
+    "reason": "Tracking is vendor-run: NHL EDGE by SMT, optical data from Hawk-Eye, scoring models on AWS.",
+    "source_url": "https://hockeyrinks.ca/magazine/teaching-a-machine-to-understand-hockey/",
+    "source_date": "2026-12-11"
+  },
+  {
+    "name": "ESPN",
+    "lane": "Enterprise",
+    "reason_type": "does_not_train_own_models",
+    "reason": "Its public AI work uses bought tools such as AudioShake audio separation, not its own vision models.",
+    "source_url": "https://www.audioshake.ai/post/how-espn-uses-ai-audio-separation-to-unlock-sports-content-for-rights-cleared-distribution-on-streaming-digital-and-social-media",
+    "source_date": "2026-04"
+  },
+  {
+    "name": "GE Aerospace",
+    "lane": "Enterprise",
+    "reason_type": "does_not_train_own_models",
+    "reason": "Engine inspection AI comes through Waygate Technologies (Baker Hughes), a partner's product.",
+    "source_url": "https://www.geaerospace.com/news/press-releases/waygate-technologies-ge-aerospace-drive-future-automated-engine-maintenance",
+    "source_date": "2026-04-07"
+  },
+  {
+    "name": "Universal Robots (Teradyne Robotics)",
+    "lane": "Physical AI",
+    "reason_type": "rival_lock_in",
+    "reason": "A Scale AI data-capture partnership embeds Scale's data engine.",
+    "source_url": "https://scale.com/blog/scale-ai-universal-robots-physical-ai",
+    "source_date": "2026-03-16"
+  },
+  {
+    "name": "Physical Intelligence",
+    "lane": "Physical AI",
+    "reason_type": "rival_lock_in",
+    "reason": "Named as a Scale AI robotics data customer; also West Coast.",
+    "source_url": "https://robotics.farantzos.com/suppliers/scale-ai/",
+    "source_date": "2026-12-15"
+  },
+  {
+    "name": "Generalist AI",
+    "lane": "Physical AI",
+    "reason_type": "rival_lock_in",
+    "reason": "Named as a Scale AI robotics data customer; also West Coast.",
+    "source_url": "https://robotics.farantzos.com/suppliers/scale-ai/",
+    "source_date": "2026-12-15"
+  },
+  {
+    "name": "Cobot",
+    "lane": "Physical AI",
+    "reason_type": "rival_lock_in",
+    "reason": "Named as a Scale AI robotics data customer; also West Coast.",
+    "source_url": "https://robotics.farantzos.com/suppliers/scale-ai/",
+    "source_date": "2026-12-15"
+  },
+  {
+    "name": "Genius Sports",
+    "lane": "Enterprise",
+    "reason_type": "rival_lock_in",
+    "reason": "London HQ and a past Labelbox customer story.",
+    "source_url": "https://labelbox.com/blog/genius-artificial-intelligence-transformation-of-pro-sports",
+    "source_date": "2018"
+  },
+  {
+    "name": "Meta (FAIR, NYC site)",
+    "lane": "Frontier AI",
+    "reason_type": "rival_lock_in",
+    "reason": "Meta owns 49% of Scale AI and its lab has used Surge and Mercor; buying happens in California.",
+    "source_url": "https://techcrunch.com/2025/08/29/cracks-are-forming-in-metas-partnership-with-scale-ai/",
+    "source_date": "2025-08-29"
+  },
+  {
+    "name": "Tutor Intelligence",
+    "lane": "Physical AI",
+    "reason_type": "mature_in_house",
+    "reason": "Its own technical report says owning collection and labeling in-house is necessary. Watch after its Nov 2026 Series B.",
+    "source_url": "https://research.tutorintelligence.com/df1",
+    "source_date": "2026-04-30"
+  },
+  {
+    "name": "GE HealthCare",
+    "lane": "Healthcare",
+    "reason_type": "mature_in_house",
+    "reason": "Its MRI foundation model uses labels made by its own models; annotators are in Haifa and the AI team in the Bay Area.",
+    "source_url": "https://arxiv.org/html/2610.13056",
+    "source_date": "2026-10-29"
+  },
+  {
+    "name": "Bloomberg",
+    "lane": "Enterprise",
+    "reason_type": "mature_in_house",
+    "reason": "Building its own annotation platform to replace legacy tools, led from New York and Princeton.",
+    "source_url": "https://linkedin.com/in/yanwen-qi-73848b7",
+    "source_date": "2026-11-12"
+  },
+  {
+    "name": "Cohere",
+    "lane": "Frontier AI",
+    "reason_type": "mature_in_house",
+    "reason": "Hires its own Data Annotation Specialist staff, a mature in-house workforce.",
+    "source_url": "https://builtin.com/job/data-annotation-specialist-safety/9497553",
+    "source_date": "2026-12-20"
+  },
+  {
+    "name": "IBM Research (Granite)",
+    "lane": "Frontier AI",
+    "reason_type": "mature_in_house",
+    "reason": "Deep in-house research org that trains vision on real and synthetic documents.",
+    "source_url": "https://research.ibm.com/blog/granite-4-1-ai-foundation-models",
+    "source_date": "2026-04-29"
+  },
+  {
+    "name": "Stack AV",
+    "lane": "Physical AI",
+    "reason_type": "no_live_signal",
+    "reason": "Still testing with drivers and few public signals.",
+    "source_url": "https://registry.deploy.report/companies/stack-av",
+    "source_date": "2026-12-13"
+  },
+  {
+    "name": "Merck & Co (MSD)",
+    "lane": "Healthcare",
+    "reason_type": "no_live_signal",
+    "reason": "Imaging AI signals are intern and postdoc posts only.",
+    "source_url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/XMLNAME-2027-Future-Talent-Program---AI-ML-Biomedical-Imaging-and-Computational-Pathology---Intern_R423515",
+    "source_date": "2026-10-23"
+  },
+  {
+    "name": "Caresyntax",
+    "lane": "Healthcare",
+    "reason_type": "no_live_signal",
+    "reason": "Its last funding round is from Aug 2024 and an East Coast HQ is not verified.",
+    "source_url": "https://www.linkedin.com/posts/caresyntax_orion-surgicalintelligence-operatingroom-activity-7508151469137719298-1Ssx",
+    "source_date": "2026-09-22"
+  },
+  {
+    "name": "Verisk",
+    "lane": "Enterprise",
+    "reason_type": "no_live_signal",
+    "reason": "Uses computer vision on claim photos (XactGen Capture), but no public source on its labeling setup. Worth a second pass.",
+    "source_url": "https://www.verisk.com/4a4c4f/siteassets/monday-web-seminars/2026/pdfs/xactgen-capture-webinar-recording-slides.pdf",
+    "source_date": "2026-08-25"
+  },
+  {
+    "name": "Getty Images",
+    "lane": "Enterprise",
+    "reason_type": "no_live_signal",
+    "reason": "No live sign it trains its own vision models; its Shutterstock merger was abandoned in July 2026.",
+    "source_url": "https://www.gov.uk/government/news/getty-abandons-shutterstock-merger-plans",
+    "source_date": "2026-07-08"
+  },
+  {
+    "name": "Olympus (Odin Vision)",
+    "lane": "Healthcare",
+    "reason_type": "outside_patch",
+    "reason": "The CADDIE colonoscopy AI team is Odin Vision in London; no US data-ops signal found.",
+    "source_url": "https://www.olympus-europa.com/company/en/news/press-releases/2026-10-15t15-47-37/press-release-detail-page_39040.html",
+    "source_date": "2026-10-15"
+  },
+  {
+    "name": "Aurora Innovation",
+    "lane": "Physical AI",
+    "reason_type": "other",
+    "reason": "Light research only: a public AV trucker with driverless freight since May 2025; its in-house stack was not checked.",
+    "source_url": "https://recodex.pro/stack-av-raises-over-1b-from-softbank-can-patient-capital-buy-time-in-the-autonomous-truck-race/",
+    "source_date": "2026-08-11"
+  },
+  {
+    "name": "Gecko Robotics",
+    "lane": "Physical AI",
+    "reason_type": "other",
+    "reason": "Its data is mostly ultrasonic thickness and inspection readings, not Encord's core video and LiDAR.",
+    "source_url": "https://www.geckorobotics.com/news/navy-idiq-expansion",
+    "source_date": "2026-10-20"
+  },
+  {
+    "name": "Bot Auto",
+    "lane": "Physical AI",
+    "reason_type": "other",
+    "reason": "Good story but a small fleet of 12 to 17 trucks. Its CEO spoke at Long Horizon, so keep it warm.",
+    "source_url": "https://www.freightwaves.com/news/bot-auto-lenovo-ad1-nvidia-driverless-trucks",
+    "source_date": "2026-10-13"
+  },
+  {
+    "name": "Persona AI",
+    "lane": "Physical AI",
+    "reason_type": "other",
+    "reason": "Too early: shipyard welding humanoid prototypes due around end of 2026.",
+    "source_url": "https://houstonrobotics.com/news/article/persona-ai-65m-raised-142m-offering-form-d-shipyard-welding",
+    "source_date": "2026-10-12"
+  },
+  {
+    "name": "Butterfly Network",
+    "lane": "Healthcare",
+    "reason_type": "other",
+    "reason": "Ultrasound AI, but a smaller deal and no labeling signal found.",
+    "source_url": "https://linkedin.com/in/victor-ku-7365484",
+    "source_date": "2026-12"
+  },
+  {
+    "name": "Proscia",
+    "lane": "Healthcare",
+    "reason_type": "other",
+    "reason": "Agilent closed its purchase on Nov 4, 2026, so tool decisions are in limbo.",
+    "source_url": "https://proscia.com/press-release/agilent-completes-acquisition-of-proscia",
+    "source_date": "2026-11-04"
+  },
+  {
+    "name": "PathAI",
+    "lane": "Healthcare",
+    "reason_type": "other",
+    "reason": "Roche agreed to buy it for up to $1.05B; it will move onto Roche tooling.",
+    "source_url": "https://www.roche.com/media/releases/med-cor-2026-05-07",
+    "source_date": "2026-05-07"
+  },
+  {
+    "name": "Theator",
+    "lane": "Healthcare",
+    "reason_type": "other",
+    "reason": "Already on Encord's healthcare page (a video chat with its CTO), so treat it as known to Encord.",
+    "source_url": "https://encord.com/healthcare-ai/",
+    "source_date": "2026-12-20"
+  },
+  {
+    "name": "New York Mets",
+    "lane": "Enterprise",
+    "reason_type": "other",
+    "reason": "Real AI hiring, but one club is a small deal and the new role is generative AI, not vision.",
+    "source_url": "https://blogs.fangraphs.com/instagraphs/job-posting-new-york-mets-applied-ai-engineer-2/",
+    "source_date": "2026-10-06"
+  },
+  {
+    "name": "Reflection AI",
+    "lane": "Frontier AI",
+    "reason_type": "other",
+    "reason": "Trains text and code models, not Encord's core modalities.",
+    "source_url": "https://fortune.com/2026/10/05/reflection-ai-unveils-beam-a-new-us-based-open-source-model-to-compete-with-china/",
+    "source_date": "2026-10-05"
+  },
+  {
+    "name": "Hume AI",
+    "lane": "Frontier AI",
+    "reason_type": "other",
+    "reason": "Google licensed its tech and hired its CEO; it now sells voice evaluation with its own raters, closer to a rival.",
+    "source_url": "https://www.weekinvoiceai.com/p/hume-ais-life-after-the-google-deal",
+    "source_date": "2026-07-17"
+  },
+  {
+    "name": "Philips",
+    "lane": "Healthcare",
+    "reason_type": "current_customer",
+    "reason": "Philips appears in the customer logo row on Encord's own product pages, so it is not a new logo.",
+    "source_url": "https://encord.com/annotation-and-labeling/",
+    "source_date": "2026-12-21"
+  },
+  {
+    "name": "Mirage (formerly Captions)",
+    "lane": "Frontier AI",
+    "reason_type": "current_customer",
+    "reason": "A Captions logo appears on Encord's own site (Mirage was formerly Captions), so it is not a new logo.",
+    "source_url": "https://encord.com/best-data-labeling-platform-encord/",
+    "source_date": "2026-12-21"
+  }
+]

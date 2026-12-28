@@ -1,0 +1,50 @@
+[
+  {
+    "account": "norfolk-southern",
+    "date": "2026-12-15",
+    "type": "launch",
+    "title": "New wheel inspection system, and train portals now scan over 75% of traffic",
+    "detail": "About 55 images per wheel at up to 70 mph. Track-inspection locomotives up from 25 to 31.",
+    "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/putting-technology-to-work--a-year-of-innovation",
+    "source": "Norfolk Southern newsroom",
+    "verified": true,
+    "added": "2026-12-28",
+    "first_seen": "2026-12-28"
+  },
+  {
+    "account": "norfolk-southern",
+    "date": "2026-12-04",
+    "type": "news",
+    "title": "Merger review: environmental study scoping opens",
+    "detail": "Scoping runs to Jan 29, 2027; the study is due in the second half of 2027.",
+    "url": "https://www.stb.gov/upns-eis-fd36873/schedule/",
+    "source": "Surface Transportation Board",
+    "verified": true,
+    "added": "2026-12-28",
+    "first_seen": "2026-12-28"
+  },
+  {
+    "account": "norfolk-southern",
+    "date": "2026-07-22",
+    "type": "news",
+    "title": "131 in-house inspection models: 92 for railcars, 39 for track",
+    "detail": "Railway Age feature on the train inspection portals, with the CIO.",
+    "url": "https://www.railwayage.com/mechanical/picture-perfect/",
+    "source": "Railway Age",
+    "verified": true,
+    "added": "2026-12-28",
+    "first_seen": "2026-12-28"
+  },
+  {
+    "account": "norfolk-southern",
+    "date": "2026-04-08",
+    "type": "news",
+    "title": "CEO on the in-house AI that reads portal images",
+    "detail": "Railway Age piece on inspection technology.",
+    "url": "https://www.railwayage.com/freight/class-i/turning-finders-into-fixers-how-technology-is-advancing-rail/",
+    "source": "Railway Age",
+    "verified": true,
+    "added": "2026-12-28",
+    "first_seen": "2026-12-28"
+  }
+]

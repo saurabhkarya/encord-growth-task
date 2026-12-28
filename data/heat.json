@@ -1,0 +1,1224 @@
+{
+ "updated": "2026-12-28T15:02:22-05:00",
+ "rule": "new data job 15, people move 15, launch, paper, funding or partnership 10, news 5, matched X post 3; each halves every 21 days; capped at 100; one count per story; undated items score 0",
+ "accounts": [
+  {
+   "slug": "skild-ai",
+   "name": "Skild AI",
+   "heat": 51,
+   "trend": [
+    {
+     "date": "2026-09-30",
+     "heat": 21
+    },
+    {
+     "date": "2026-10-01",
+     "heat": 21
+    },
+    {
+     "date": "2026-10-02",
+     "heat": 25
+    },
+    {
+     "date": "2026-10-03",
+     "heat": 24
+    },
+    {
+     "date": "2026-10-04",
+     "heat": 23
+    },
+    {
+     "date": "2026-10-05",
+     "heat": 23
+    },
+    {
+     "date": "2026-10-06",
+     "heat": 22
+    },
+    {
+     "date": "2026-10-07",
+     "heat": 21
+    },
+    {
+     "date": "2026-10-08",
+     "heat": 20
+    },
+    {
+     "date": "2026-10-09",
+     "heat": 20
+    },
+    {
+     "date": "2026-10-10",
+     "heat": 19
+    },
+    {
+     "date": "2026-10-11",
+     "heat": 18
+    },
+    {
+     "date": "2026-10-12",
+     "heat": 18
+    },
+    {
+     "date": "2026-10-13",
+     "heat": 17
+    },
+    {
+     "date": "2026-10-14",
+     "heat": 37
+    },
+    {
+     "date": "2026-10-15",
+     "heat": 51
+    },
+    {
+     "date": "2026-10-16",
+     "heat": 49
+    },
+    {
+     "date": "2026-10-17",
+     "heat": 47
+    },
+    {
+     "date": "2026-10-18",
+     "heat": 46
+    },
+    {
+     "date": "2026-10-19",
+     "heat": 44
+    },
+    {
+     "date": "2026-10-20",
+     "heat": 53
+    },
+    {
+     "date": "2026-10-21",
+     "heat": 51
+    },
+    {
+     "date": "2026-10-22",
+     "heat": 49
+    },
+    {
+     "date": "2026-10-23",
+     "heat": 48
+    },
+    {
+     "date": "2026-10-24",
+     "heat": 46
+    },
+    {
+     "date": "2026-10-25",
+     "heat": 45
+    },
+    {
+     "date": "2026-10-26",
+     "heat": 43
+    },
+    {
+     "date": "2026-10-27",
+     "heat": 42
+    },
+    {
+     "date": "2026-10-28",
+     "heat": 41
+    },
+    {
+     "date": "2026-10-29",
+     "heat": 39
+    },
+    {
+     "date": "2026-10-30",
+     "heat": 38
+    },
+    {
+     "date": "2026-10-31",
+     "heat": 37
+    },
+    {
+     "date": "2026-11-01",
+     "heat": 36
+    },
+    {
+     "date": "2026-11-02",
+     "heat": 34
+    },
+    {
+     "date": "2026-11-03",
+     "heat": 33
+    },
+    {
+     "date": "2026-11-04",
+     "heat": 32
+    },
+    {
+     "date": "2026-11-05",
+     "heat": 31
+    },
+    {
+     "date": "2026-11-06",
+     "heat": 30
+    },
+    {
+     "date": "2026-11-07",
+     "heat": 29
+    },
+    {
+     "date": "2026-11-08",
+     "heat": 28
+    },
+    {
+     "date": "2026-11-09",
+     "heat": 27
+    },
+    {
+     "date": "2026-11-10",
+     "heat": 31
+    },
+    {
+     "date": "2026-11-11",
+     "heat": 30
+    },
+    {
+     "date": "2026-11-12",
+     "heat": 29
+    },
+    {
+     "date": "2026-11-13",
+     "heat": 28
+    },
+    {
+     "date": "2026-11-14",
+     "heat": 28
+    },
+    {
+     "date": "2026-11-15",
+     "heat": 27
+    },
+    {
+     "date": "2026-11-16",
+     "heat": 26
+    },
+    {
+     "date": "2026-11-17",
+     "heat": 25
+    },
+    {
+     "date": "2026-11-18",
+     "heat": 24
+    },
+    {
+     "date": "2026-11-19",
+     "heat": 23
+    },
+    {
+     "date": "2026-11-20",
+     "heat": 23
+    },
+    {
+     "date": "2026-11-21",
+     "heat": 22
+    },
+    {
+     "date": "2026-11-22",
+     "heat": 21
+    },
+    {
+     "date": "2026-11-23",
+     "heat": 20
+    },
+    {
+     "date": "2026-11-24",
+     "heat": 20
+    },
+    {
+     "date": "2026-11-25",
+     "heat": 19
+    },
+    {
+     "date": "2026-11-26",
+     "heat": 19
+    },
+    {
+     "date": "2026-11-27",
+     "heat": 18
+    },
+    {
+     "date": "2026-11-28",
+     "heat": 17
+    },
+    {
+     "date": "2026-11-29",
+     "heat": 17
+    },
+    {
+     "date": "2026-11-30",
+     "heat": 31
+    },
+    {
+     "date": "2026-12-01",
+     "heat": 40
+    },
+    {
+     "date": "2026-12-02",
+     "heat": 39
+    },
+    {
+     "date": "2026-12-03",
+     "heat": 38
+    },
+    {
+     "date": "2026-12-04",
+     "heat": 36
+    },
+    {
+     "date": "2026-12-05",
+     "heat": 35
+    },
+    {
+     "date": "2026-12-06",
+     "heat": 34
+    },
+    {
+     "date": "2026-12-07",
+     "heat": 33
+    },
+    {
+     "date": "2026-12-08",
+     "heat": 32
+    },
+    {
+     "date": "2026-12-09",
+     "heat": 46
+    },
+    {
+     "date": "2026-12-10",
+     "heat": 44
+    },
+    {
+     "date": "2026-12-11",
+     "heat": 53
+    },
+    {
+     "date": "2026-12-12",
+     "heat": 51
+    },
+    {
+     "date": "2026-12-13",
+     "heat": 50
+    },
+    {
+     "date": "2026-12-14",
+     "heat": 48
+    },
+    {
+     "date": "2026-12-15",
+     "heat": 51
+    },
+    {
+     "date": "2026-12-16",
+     "heat": 50
+    },
+    {
+     "date": "2026-12-17",
+     "heat": 58
+    },
+    {
+     "date": "2026-12-18",
+     "heat": 71
+    },
+    {
+     "date": "2026-12-19",
+     "heat": 69
+    },
+    {
+     "date": "2026-12-20",
+     "heat": 67
+    },
+    {
+     "date": "2026-12-21",
+     "heat": 65
+    },
+    {
+     "date": "2026-12-22",
+     "heat": 62
+    },
+    {
+     "date": "2026-12-23",
+     "heat": 60
+    },
+    {
+     "date": "2026-12-24",
+     "heat": 58
+    },
+    {
+     "date": "2026-12-25",
+     "heat": 57
+    },
+    {
+     "date": "2026-12-26",
+     "heat": 55
+    },
+    {
+     "date": "2026-12-27",
+     "heat": 53
+    },
+    {
+     "date": "2026-12-28",
+     "heat": 51
+    }
+   ],
+   "parts": {
+    "jobs": 13.4,
+    "launches": 17.2,
+    "people": 6.0,
+    "social": 0.0,
+    "news": 14.6
+   },
+   "signal_count": 35,
+   "top": [
+    {
+     "title": "Hiring Manager - Data Collection (Bengaluru)",
+     "type": "job",
+     "date": "2026-12-18",
+     "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008",
+     "points": 10.8,
+     "reports": 1
+    },
+    {
+     "title": "Loops of Steel: Steel 0.4.0 simulation release",
+     "type": "paper",
+     "date": "2026-12-17",
+     "url": "https://www.skild.ai/blogs/loops-of-steel",
+     "points": 7.0,
+     "reports": 2
+    },
+    {
+     "title": "Joanna Doven joins Skild as director of business",
+     "type": "people",
+     "date": "2026-11-30",
+     "url": "https://dealroom.co/news/179581-pittsburgh-s-ai-strike-team-winds-down-as-founder-joins-14b-skild-ai/",
+     "points": 6.0,
+     "reports": 2
+    }
+   ],
+   "newest": {
+    "title": "Hiring Manager - Data Collection (Bengaluru)",
+    "date": "2026-12-18",
+    "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008"
+   }
+  },
+  {
+   "slug": "jnj-medtech",
+   "name": "J&J MedTech (Polyphonic)",
+   "heat": 27,
+   "trend": [
+    {
+     "date": "2026-09-30",
+     "heat": 3
+    },
+    {
+     "date": "2026-10-01",
+     "heat": 3
+    },
+    {
+     "date": "2026-10-02",
+     "heat": 3
+    },
+    {
+     "date": "2026-10-03",
+     "heat": 2
+    },
+    {
+     "date": "2026-10-04",
+     "heat": 2
+    },
+    {
+     "date": "2026-10-05",
+     "heat": 2
+    },
+    {
+     "date": "2026-10-06",
+     "heat": 7
+    },
+    {
+     "date": "2026-10-07",
+     "heat": 7
+    },
+    {
+     "date": "2026-10-08",
+     "heat": 12
+    },
+    {
+     "date": "2026-10-09",
+     "heat": 11
+    },
+    {
+     "date": "2026-10-10",
+     "heat": 11
+    },
+    {
+     "date": "2026-10-11",
+     "heat": 11
+    },
+    {
+     "date": "2026-10-12",
+     "heat": 10
+    },
+    {
+     "date": "2026-10-13",
+     "heat": 10
+    },
+    {
+     "date": "2026-10-14",
+     "heat": 10
+    },
+    {
+     "date": "2026-10-15",
+     "heat": 9
+    },
+    {
+     "date": "2026-10-16",
+     "heat": 9
+    },
+    {
+     "date": "2026-10-17",
+     "heat": 9
+    },
+    {
+     "date": "2026-10-18",
+     "heat": 8
+    },
+    {
+     "date": "2026-10-19",
+     "heat": 8
+    },
+    {
+     "date": "2026-10-20",
+     "heat": 13
+    },
+    {
+     "date": "2026-10-21",
+     "heat": 13
+    },
+    {
+     "date": "2026-10-22",
+     "heat": 17
+    },
+    {
+     "date": "2026-10-23",
+     "heat": 17
+    },
+    {
+     "date": "2026-10-24",
+     "heat": 16
+    },
+    {
+     "date": "2026-10-25",
+     "heat": 15
+    },
+    {
+     "date": "2026-10-26",
+     "heat": 15
+    },
+    {
+     "date": "2026-10-27",
+     "heat": 14
+    },
+    {
+     "date": "2026-10-28",
+     "heat": 14
+    },
+    {
+     "date": "2026-10-29",
+     "heat": 14
+    },
+    {
+     "date": "2026-10-30",
+     "heat": 18
+    },
+    {
+     "date": "2026-10-31",
+     "heat": 18
+    },
+    {
+     "date": "2026-11-01",
+     "heat": 17
+    },
+    {
+     "date": "2026-11-02",
+     "heat": 21
+    },
+    {
+     "date": "2026-11-03",
+     "heat": 21
+    },
+    {
+     "date": "2026-11-04",
+     "heat": 20
+    },
+    {
+     "date": "2026-11-05",
+     "heat": 19
+    },
+    {
+     "date": "2026-11-06",
+     "heat": 19
+    },
+    {
+     "date": "2026-11-07",
+     "heat": 18
+    },
+    {
+     "date": "2026-11-08",
+     "heat": 18
+    },
+    {
+     "date": "2026-11-09",
+     "heat": 17
+    },
+    {
+     "date": "2026-11-10",
+     "heat": 16
+    },
+    {
+     "date": "2026-11-11",
+     "heat": 16
+    },
+    {
+     "date": "2026-11-12",
+     "heat": 15
+    },
+    {
+     "date": "2026-11-13",
+     "heat": 15
+    },
+    {
+     "date": "2026-11-14",
+     "heat": 14
+    },
+    {
+     "date": "2026-11-15",
+     "heat": 14
+    },
+    {
+     "date": "2026-11-16",
+     "heat": 13
+    },
+    {
+     "date": "2026-11-17",
+     "heat": 13
+    },
+    {
+     "date": "2026-11-18",
+     "heat": 13
+    },
+    {
+     "date": "2026-11-19",
+     "heat": 22
+    },
+    {
+     "date": "2026-11-20",
+     "heat": 22
+    },
+    {
+     "date": "2026-11-21",
+     "heat": 21
+    },
+    {
+     "date": "2026-11-22",
+     "heat": 20
+    },
+    {
+     "date": "2026-11-23",
+     "heat": 34
+    },
+    {
+     "date": "2026-11-24",
+     "heat": 33
+    },
+    {
+     "date": "2026-11-25",
+     "heat": 32
+    },
+    {
+     "date": "2026-11-26",
+     "heat": 31
+    },
+    {
+     "date": "2026-11-27",
+     "heat": 30
+    },
+    {
+     "date": "2026-11-28",
+     "heat": 29
+    },
+    {
+     "date": "2026-11-29",
+     "heat": 28
+    },
+    {
+     "date": "2026-11-30",
+     "heat": 27
+    },
+    {
+     "date": "2026-12-01",
+     "heat": 26
+    },
+    {
+     "date": "2026-12-02",
+     "heat": 26
+    },
+    {
+     "date": "2026-12-03",
+     "heat": 40
+    },
+    {
+     "date": "2026-12-04",
+     "heat": 38
+    },
+    {
+     "date": "2026-12-05",
+     "heat": 37
+    },
+    {
+     "date": "2026-12-06",
+     "heat": 36
+    },
+    {
+     "date": "2026-12-07",
+     "heat": 35
+    },
+    {
+     "date": "2026-12-08",
+     "heat": 34
+    },
+    {
+     "date": "2026-12-09",
+     "heat": 33
+    },
+    {
+     "date": "2026-12-10",
+     "heat": 32
+    },
+    {
+     "date": "2026-12-11",
+     "heat": 31
+    },
+    {
+     "date": "2026-12-12",
+     "heat": 30
+    },
+    {
+     "date": "2026-12-13",
+     "heat": 29
+    },
+    {
+     "date": "2026-12-14",
+     "heat": 43
+    },
+    {
+     "date": "2026-12-15",
+     "heat": 41
+    },
+    {
+     "date": "2026-12-16",
+     "heat": 40
+    },
+    {
+     "date": "2026-12-17",
+     "heat": 39
+    },
+    {
+     "date": "2026-12-18",
+     "heat": 37
+    },
+    {
+     "date": "2026-12-19",
+     "heat": 36
+    },
+    {
+     "date": "2026-12-20",
+     "heat": 35
+    },
+    {
+     "date": "2026-12-21",
+     "heat": 34
+    },
+    {
+     "date": "2026-12-22",
+     "heat": 33
+    },
+    {
+     "date": "2026-12-23",
+     "heat": 32
+    },
+    {
+     "date": "2026-12-24",
+     "heat": 31
+    },
+    {
+     "date": "2026-12-25",
+     "heat": 30
+    },
+    {
+     "date": "2026-12-26",
+     "heat": 29
+    },
+    {
+     "date": "2026-12-27",
+     "heat": 28
+    },
+    {
+     "date": "2026-12-28",
+     "heat": 27
+    }
+   ],
+   "parts": {
+    "jobs": 4.7,
+    "launches": 7.2,
+    "people": 9.4,
+    "social": 0.0,
+    "news": 5.5
+   },
+   "signal_count": 19,
+   "top": [
+    {
+     "title": "MedTech Worldwide Chairman Tim Schmid to retire; Surgery chair joins Executive Committee",
+     "type": "people",
+     "date": "2026-12-14",
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-executive-committee-retirements-and-appointments",
+     "points": 9.4,
+     "reports": 2
+    },
+    {
+     "title": "Sr Principal MLOps Engineer, Auris Health (Santa Clara)",
+     "type": "job",
+     "date": "2026-11-23",
+     "url": "https://www.careers.jnj.com/en/jobs/r-111363/sr-principal-mlops-engineer/",
+     "points": 4.7,
+     "reports": 2
+    },
+    {
+     "title": "MONARCH Platform for Urology launched in the US",
+     "type": "launch",
+     "date": "2026-12-03",
+     "url": "https://healthcare-digital.com/news/jj-launches-monarch-robot-for-kidney-stone-surgery-in-us",
+     "points": 4.4,
+     "reports": 2
+    }
+   ],
+   "newest": {
+    "title": "MedTech Worldwide Chairman Tim Schmid to retire; Surgery chair joins Executive Committee",
+    "date": "2026-12-14",
+    "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-executive-committee-retirements-and-appointments"
+   }
+  },
+  {
+   "slug": "norfolk-southern",
+   "name": "Norfolk Southern",
+   "heat": 9,
+   "trend": [
+    {
+     "date": "2026-09-30",
+     "heat": 1
+    },
+    {
+     "date": "2026-10-01",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-02",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-03",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-04",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-05",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-06",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-07",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-08",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-09",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-10",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-11",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-12",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-13",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-14",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-15",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-16",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-17",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-18",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-19",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-20",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-21",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-22",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-23",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-24",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-25",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-26",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-27",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-28",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-29",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-30",
+     "heat": 0
+    },
+    {
+     "date": "2026-10-31",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-01",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-02",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-03",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-04",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-05",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-06",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-07",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-08",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-09",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-10",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-11",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-12",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-13",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-14",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-15",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-16",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-17",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-18",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-19",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-20",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-21",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-22",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-23",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-24",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-25",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-26",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-27",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-28",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-29",
+     "heat": 0
+    },
+    {
+     "date": "2026-11-30",
+     "heat": 0
+    },
+    {
+     "date": "2026-12-01",
+     "heat": 0
+    },
+    {
+     "date": "2026-12-02",
+     "heat": 0
+    },
+    {
+     "date": "2026-12-03",
+     "heat": 0
+    },
+    {
+     "date": "2026-12-04",
+     "heat": 5
+    },
+    {
+     "date": "2026-12-05",
+     "heat": 5
+    },
+    {
+     "date": "2026-12-06",
+     "heat": 5
+    },
+    {
+     "date": "2026-12-07",
+     "heat": 5
+    },
+    {
+     "date": "2026-12-08",
+     "heat": 4
+    },
+    {
+     "date": "2026-12-09",
+     "heat": 4
+    },
+    {
+     "date": "2026-12-10",
+     "heat": 4
+    },
+    {
+     "date": "2026-12-11",
+     "heat": 4
+    },
+    {
+     "date": "2026-12-12",
+     "heat": 4
+    },
+    {
+     "date": "2026-12-13",
+     "heat": 4
+    },
+    {
+     "date": "2026-12-14",
+     "heat": 4
+    },
+    {
+     "date": "2026-12-15",
+     "heat": 14
+    },
+    {
+     "date": "2026-12-16",
+     "heat": 13
+    },
+    {
+     "date": "2026-12-17",
+     "heat": 13
+    },
+    {
+     "date": "2026-12-18",
+     "heat": 12
+    },
+    {
+     "date": "2026-12-19",
+     "heat": 12
+    },
+    {
+     "date": "2026-12-20",
+     "heat": 11
+    },
+    {
+     "date": "2026-12-21",
+     "heat": 11
+    },
+    {
+     "date": "2026-12-22",
+     "heat": 11
+    },
+    {
+     "date": "2026-12-23",
+     "heat": 10
+    },
+    {
+     "date": "2026-12-24",
+     "heat": 10
+    },
+    {
+     "date": "2026-12-25",
+     "heat": 10
+    },
+    {
+     "date": "2026-12-26",
+     "heat": 9
+    },
+    {
+     "date": "2026-12-27",
+     "heat": 9
+    },
+    {
+     "date": "2026-12-28",
+     "heat": 9
+    }
+   ],
+   "parts": {
+    "jobs": 0.0,
+    "launches": 6.5,
+    "people": 0.0,
+    "social": 0.0,
+    "news": 2.3
+   },
+   "signal_count": 4,
+   "top": [
+    {
+     "title": "New wheel inspection system, and train portals now scan over 75% of traffic",
+     "type": "launch",
+     "date": "2026-12-15",
+     "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/putting-technology-to-work--a-year-of-innovation",
+     "points": 6.5,
+     "reports": 1
+    },
+    {
+     "title": "Merger review: environmental study scoping opens",
+     "type": "news",
+     "date": "2026-12-04",
+     "url": "https://www.stb.gov/upns-eis-fd36873/schedule/",
+     "points": 2.3,
+     "reports": 1
+    },
+    {
+     "title": "131 in-house inspection models: 92 for railcars, 39 for track",
+     "type": "news",
+     "date": "2026-07-22",
+     "url": "https://www.railwayage.com/mechanical/picture-perfect/",
+     "points": 0.0,
+     "reports": 1
+    }
+   ],
+   "newest": {
+    "title": "New wheel inspection system, and train portals now scan over 75% of traffic",
+    "date": "2026-12-15",
+    "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/putting-technology-to-work--a-year-of-innovation"
+   }
+  }
+ ]
+}

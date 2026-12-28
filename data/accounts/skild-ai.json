@@ -1,0 +1,207 @@
+{
+  "slug": "skild-ai",
+  "name": "Skild AI",
+  "one_line": "Pittsburgh robot foundation model company (Skild Brain, model S1) that says it spends three dollars on data quality control for every dollar it spends collecting data.",
+  "hq": "Pittsburgh, PA (East Liberty). Other offices: San Mateo, CA and Bengaluru, India.",
+  "east_coast_sites": [
+    "Pittsburgh HQ, East Liberty (Dealroom, 2026-12-07)",
+    "Robots patrolling LaGuardia Airport terminals in New York, 24/7 (TNW podcast with Abhinav Gupta, 2026-12-11)",
+    "Robots at Pittsburgh International Airport (TNW, 2026-12-11)",
+    "Office concierge robot pilot planned in the Pittsburgh office (Skild blog, 2026-12-01)"
+  ],
+  "what_they_build": "One AI model that controls many kinds of robot body (arms, humanoids, quadrupeds, mobile robots). S1, launched 2026-08-18, learns a new task from one video demonstration. Sold as robots-as-a-service and through ABB and Universal Robots. Crossed $100M annual recurring revenue with 60+ paying customers (Skild blog, 2026-09-10).",
+  "data_they_work_with": "Four sources it scales in-house: robot teleoperation, UMI handheld-gripper capture, egocentric (head-camera) human video and simulation, plus data from deployed robots. Its S1 scaling study trained on up to 100,000 hours drawn from a filtered subset of its pre-training pool. Every data point is screened for low-level precision, task coherence and annotation fidelity before pre-training. Annotation covers image, video, 3D and audio (Senior Master Annotator post).",
+  "why_fit": [
+    "Their own blog names data quality control as their biggest data cost: three dollars of QC per dollar of collection. Curation and QA are what Encord's platform does.",
+    "Same data mix Encord collects and labels: teleop, UMI grippers and egocentric video are all on encord.com/data-collection.",
+    "Encord-REACH, Encord's production hand-tracking model for egocentric video, fixes left/right hand swaps that other models make 27% of the time on third-party data. Egocentric video is Skild's biggest data source by scale.",
+    "They run a growing in-house and contractor annotation operation in Bengaluru and are hiring a Data Collection Manager there now (posted 2026-12-18) who will track accepted data hours and first-pass acceptance rates.",
+    "Deployments now feed data back: their Dec 9 post shows robots learning from their own failed picks in customer warehouses. More deployments mean more data to sort and check.",
+    "Warm door: CEO Deepak Pathak gave the opening keynote at Encord's Long Horizon summit on 2026-10-20, and Skild's own post thanked Encord for the event."
+  ],
+  "encord_proof": {
+    "story": "Pickle Robot (Cambridge, MA): manipulation robots for warehouses",
+    "url": "https://encord.com/customers/pickle-robot/",
+    "numbers": "60% faster model iteration, 30% better annotation accuracy, 15% better grasping accuracy; before Encord, engineers spent 20+ minutes per audit cycle with high rejection rates",
+    "why_it_transfers": "Same pain Skild names: too much cost in checking and rejecting data. Same work: robot manipulation in warehouses, where Skild earns most of its revenue. Where it does not transfer: Pickle labels one robot's data; Skild pools four data sources across many robot bodies at foundation-model scale. Archetype AI (70% productivity gain, annotation speed doubled, https://encord.com/customers/archetype-ai/) is the closer company shape, a physical AI foundation model team, but its pain was video annotation tooling, not QC cost."
+  },
+  "their_words": [
+    {
+      "text": "For every dollar we spend on collecting data, we spend three on quality control.",
+      "who": "Skild AI (company blog)",
+      "title": "Introducing S1",
+      "url": "https://www.skild.ai/blogs/s1",
+      "date": "2026-08-18",
+      "is_quote": true
+    },
+    {
+      "text": "At robotics we are very data hungry. We just don't have enough data.",
+      "who": "Abhinav Gupta",
+      "title": "Co-founder and President",
+      "url": "https://thenextweb.com/news/skild-ai-gpt-moment-robots-abhinav-gupta",
+      "date": "2026-08-24",
+      "is_quote": true
+    },
+    {
+      "text": "Robots first learn from videos and simulation, then collect real-world data on the job that feeds back into the model.",
+      "who": "Abhinav Gupta",
+      "title": "Co-founder and President",
+      "url": "https://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast",
+      "date": "2026-12-11",
+      "is_quote": false
+    },
+    {
+      "text": "Deployment creates the missing data flywheel: real-world failures and experience become new training data for the next model.",
+      "who": "Deepak Pathak",
+      "title": "Co-founder and CEO",
+      "url": "https://odsc.ai/speakers-portfolio/adaptive-general-intelligence-for-the-physical-world/",
+      "date": "2026-10-02",
+      "is_quote": false
+    },
+    {
+      "text": "The Data Collection Manager will be measured on accepted data hours and first-pass acceptance rates.",
+      "who": "Skild AI (job post)",
+      "title": "Manager - Data Collection, Bengaluru",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008",
+      "date": "2026-12-18",
+      "is_quote": false
+    }
+  ],
+  "buying_map": [
+    {
+      "order": 1,
+      "role_type": "champion",
+      "name": "Abhinav Gupta",
+      "title": "Co-founder and President",
+      "source_url": "https://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast",
+      "verified_date": "2026-12-11",
+      "why": "Talks about the data problem in every interview (TNW Aug 24 and Dec 11). The more operational founder in public. Reach him through the Long Horizon relationship with his co-founder."
+    },
+    {
+      "order": 2,
+      "role_type": "evaluator",
+      "name": null,
+      "title": "Owner of data annotation and labelling tooling (the Technical Product Manager, Data Annotation & Labelling seat)",
+      "source_url": "https://jobs.menlovc.com/companies/skild-ai-2-f6421003-ec91-4d3f-808a-fbe87250aaab/jobs/70778330-technical-product-manager-data-annotation-labelling",
+      "verified_date": "2026-03-15",
+      "why": "Owns annotation pipelines and contractor management end to end. Would run any pilot. The post is closed, so the seat is probably filled, but no public source names the person."
+    },
+    {
+      "order": 3,
+      "role_type": "champion",
+      "name": null,
+      "title": "Data collection and data operations lead, Bengaluru (Manager - Data Collection, open now)",
+      "source_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008",
+      "verified_date": "2026-12-21",
+      "why": "Feels the pain daily: owns data quality, root-cause analysis on rejected data, accepted data hours and first-pass acceptance. A new hire in their first 90 days looks for tools."
+    },
+    {
+      "order": 4,
+      "role_type": "signer",
+      "name": "Deepak Pathak",
+      "title": "Co-founder and CEO",
+      "source_url": "https://encord.com/long-horizon/program/",
+      "verified_date": "2026-12-21",
+      "why": "Opened Encord's Long Horizon summit on 2026-10-20, so the relationship already exists. Signs anything that touches the core data engine. Use him for the intro, not as the first pitch."
+    },
+    {
+      "order": 5,
+      "role_type": "blocker",
+      "name": null,
+      "title": "ML training and data infrastructure lead (the team that builds labeling tooling and runs NVIDIA Cosmos Curator)",
+      "source_url": "https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/",
+      "verified_date": "2026-09-10",
+      "why": "NVIDIA says Cosmos Curator already annotates, filters and organizes Skild's data, and a Skild CV engineer post asks for people to design labeling tooling in-house. This team may see Encord as overlap. Pre-empt it: Encord runs NVIDIA Cosmos Reason 2 and Embed natively (Encord blog, 2026-06-03), so it adds to their stack rather than replacing it."
+    }
+  ],
+  "first_move": "To Abhinav Gupta, through an intro from Deepak Pathak after his Long Horizon keynote. Line 1: Your S1 post says you spend three dollars on quality control for every dollar of collection. Line 2: Encord Data Labs will run its production egocentric hand-tracking model (REACH) and curation on a sample of your egocentric and UMI episodes, inside your own cloud, and send back which ones would fail your precision and annotation-fidelity screen, with a first-pass acceptance rate. Line 3: Two weeks, no cost, and your team keeps the scored list.",
+  "risks": [
+    "They say they scale all data sources in-house (S1 blog) and already use NVIDIA Cosmos Curator to annotate, filter and organize data (NVIDIA blog, 2026-09-10).",
+    "Much of the annotation and QA work sits in Bengaluru. So the pitch must be cost per accepted hour, not seats.",
+    "Their job posts mention third-party data vendors.",
+    "Founders are CMU researchers and a CV engineer post asks for in-house labeling tooling: they may prefer to build.",
+    "The relationship is speaker only. Nothing public shows a commercial conversation, so the opener must not imply one.",
+    "If the deal grows into data collection or annotation services, agree scope and timing before promising anything.",
+    "Day-to-day data users sit in Bengaluru and San Mateo, not Pittsburgh. In-person East Coast plays reach the founders, not the data team."
+  ],
+  "scores": {
+    "data_match": 25,
+    "why_now": 17,
+    "proof": 12,
+    "deal_size": 15,
+    "reach": 11,
+    "brand": 10
+  },
+  "evidence": {
+    "data_match": "Teleop, UMI, egocentric video and simulation at up to 100,000 hours, every data point screened for precision and annotation fidelity (S1 blog, 2026-08-18).",
+    "why_now": "Data Collection Manager posted 2026-12-18; deployment-learning post 2026-12-09; Gupta data interview 2026-12-11. No post naming a tool or a vendor change, so not full marks.",
+    "proof": "Pickle Robot (manipulation, audit and rejection pain) and Archetype AI (physical AI foundation model) are live stories; no Encord story yet at foundation-model scale across many robot bodies.",
+    "deal_size": "$100M ARR and 60+ customers (2026-09-10), three sites, four data sources, and a need for platform plus collection and annotation services.",
+    "reach": "Pittsburgh HQ and LaGuardia deployment are East Coast, and the CEO opened Long Horizon; but most data operations staff are in Bengaluru and San Mateo.",
+    "brand": "Valued above $14B (Series C, 2026-01-14) and backed by SoftBank, NVIDIA and Bezos: a logo every robotics founder knows."
+  },
+  "open_questions": [
+    "Who holds the annotation tooling seat today, and what tool do they label in? No public source names either.",
+    "Does Skild buy egocentric or teleop data from outside vendors today, and which ones?",
+    "How far does Cosmos Curator go in their pipeline: pre-filtering only, or also human review?",
+    "Has anyone at Encord followed up with Skild since the 2026-10-20 keynote?",
+    "Is Encord's REACH output usable on Skild's own head-camera rigs without retraining?"
+  ],
+  "last_checked": "2026-12-28",
+  "opening_steps": [
+    {
+      "n": 1,
+      "action": "Thank him for his Long Horizon keynote and ask for an intro to his co-founder.",
+      "target": "Deepak Pathak",
+      "target_title": "Co-founder and CEO",
+      "channel": "Email",
+      "timing": "Week 1",
+      "outcome": "Intro to Abhinav Gupta"
+    },
+    {
+      "n": 2,
+      "action": "Open with Skild's own number: three dollars of quality control for every dollar of collection. Offer a free two-week test of hand tracking and curation on a sample of their episodes.",
+      "target": "Abhinav Gupta",
+      "target_title": "Co-founder and President",
+      "channel": "Email",
+      "timing": "Week 2",
+      "outcome": "Yes to the test, and who owns annotation tooling"
+    },
+    {
+      "n": 3,
+      "action": "Agree the sample of egocentric and UMI episodes and the precision and annotation rules each one must pass.",
+      "target": null,
+      "target_title": "Owner of data annotation and labelling tooling (the Technical Product Manager, Data Annotation & Labelling seat)",
+      "channel": "LinkedIn",
+      "timing": "Week 3",
+      "outcome": "A sample and written pass rules"
+    },
+    {
+      "n": 4,
+      "action": "Run the test. Send back the scored list, showing which episodes would fail their screen.",
+      "target": "Abhinav Gupta",
+      "target_title": "Co-founder and President",
+      "channel": "Email",
+      "timing": "Weeks 4 to 5",
+      "outcome": "A first-pass acceptance rate they trust"
+    },
+    {
+      "n": 5,
+      "action": "Show how Encord works next to Cosmos Curator, not against it.",
+      "target": null,
+      "target_title": "ML training and data infrastructure lead (the team that builds labeling tooling and runs NVIDIA Cosmos Curator)",
+      "channel": "Event",
+      "timing": "NVIDIA GTC, Mar 15 to 18",
+      "outcome": "No overlap objection from the in-house tooling team"
+    },
+    {
+      "n": 6,
+      "action": "Share the test results and the cost per accepted hour. Agree scope and timing before promising anything.",
+      "target": "Deepak Pathak",
+      "target_title": "Co-founder and CEO",
+      "channel": "Email",
+      "timing": "After GTC",
+      "outcome": "Decision on a paid first project"
+    }
+  ]
+}

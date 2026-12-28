@@ -1,0 +1,10 @@
+{
+  "account": "norfolk-southern",
+  "checked": "2026-12-28T15:10:00-05:00",
+  "board_url": "https://jobs.nscorp.com/search/?q=computer+vision",
+  "board_type": "manual",
+  "view": "manual",
+  "view_note": "Checked by hand: a search for \"computer vision\" on the careers site showed no computer vision or data labeling role in the first page of results.",
+  "roles": [],
+  "history": []
+}

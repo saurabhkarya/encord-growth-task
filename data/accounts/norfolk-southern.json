@@ -1,0 +1,168 @@
+{
+  "slug": "norfolk-southern",
+  "name": "Norfolk Southern",
+  "one_line": "Freight railroad that photographs moving trains and builds its own inspection AI: 131 models across railcars and track, and a new wheel camera system this year.",
+  "hq": "Atlanta, GA",
+  "east_coast_sites": [
+    "Atlanta, GA: headquarters, and the location on its data and AI job posts",
+    "11 train inspection portals at 10 sites across its network (Railway Age, 2026-07-22)"
+  ],
+  "what_they_build": "Its own inspection AI. Train portals photograph passing railcars and models flag likely defects for people to review. Sister systems check wheels and track. The in-house data science and AI team has built 92 railcar models and 39 track models (Railway Age, 2026-07-22).",
+  "data_they_work_with": "About 1,000 very high-resolution images per railcar at each portal (Railway Age, 2026-07-22). The new Wheel Integrity System takes about 55 images per wheel at up to 70 mph. Portals scan more than 75% of traffic each month, and 31 locomotives now carry track-inspection gear, up from 25 in 2025 (Norfolk Southern, 2026-12-15).",
+  "why_fit": [
+    "The data is a near-perfect match: high-resolution images of moving objects, where rare defects matter most.",
+    "They train their own models. 131 of them is a lot of labels to keep consistent.",
+    "The camera fleet grew this year, so there are new image types to label.",
+    "Encord already has the closest story: UVeye photographs moving vehicles to find damage.",
+    "It opens a new vertical. Encord has no public railroad customer, and other railroads run similar inspection portals.",
+    "A small software pilot is enough to start. No large labeling service is needed."
+  ],
+  "encord_proof": {
+    "story": "UVeye (vehicle inspection)",
+    "url": "https://encord.com/customers/uveye-case-study/",
+    "numbers": "20 to 30% better annotation rate; labeling issues found earlier",
+    "why_it_transfers": "Both photograph moving vehicles and look for rare, safety-critical defects. Where it does not transfer: UVeye inspects road vehicles, and Encord has no rail story yet. Zeitview, which inspects infrastructure from the air, is the second story to bring."
+  },
+  "their_words": [
+    {
+      "text": "This isn’t about replacing human expertise; it’s about amplifying it",
+      "who": "Anil Bhatt",
+      "title": "EVP and Chief Information and Digital Officer",
+      "url": "https://www.railwayage.com/mechanical/picture-perfect/",
+      "date": "2026-07-22",
+      "is_quote": true
+    },
+    {
+      "text": "The best technology helps people solve real problems, and the aim is a smarter, safer, more connected railroad.",
+      "who": "Anil Bhatt",
+      "title": "EVP and Chief Information and Digital Officer",
+      "url": "https://www.norfolksouthern.com/en/newsroom/story-yard/putting-technology-to-work--a-year-of-innovation",
+      "date": "2026-12-15",
+      "is_quote": false
+    },
+    {
+      "text": "In-house data scientists have built the algorithms that read the portal images.",
+      "who": "Mark George",
+      "title": "President and CEO",
+      "url": "https://www.railwayage.com/freight/class-i/turning-finders-into-fixers-how-technology-is-advancing-rail/",
+      "date": "2026-04-08",
+      "is_quote": false
+    }
+  ],
+  "buying_map": [
+    {
+      "order": 1,
+      "role_type": "champion",
+      "name": "Aashis K.",
+      "title": "Sr. Computer Vision Scientist",
+      "source_url": "https://www.linkedin.com/in/sraashis",
+      "verified_date": "2026-12-21",
+      "why": "Closest named person to the daily work: collecting images, labeling them and retraining. Title from a public LinkedIn profile only."
+    },
+    {
+      "order": 2,
+      "role_type": "evaluator",
+      "name": "Akshay Chauhan",
+      "title": "Sr. Director Analytics (Digital and Technology)",
+      "source_url": "https://www.linkedin.com/in/akshay-chauhan-5b99542",
+      "verified_date": "2026-12-21",
+      "why": "Leads the data science and AI team, including computer vision, so likely judges a pilot. Title from a public LinkedIn profile only."
+    },
+    {
+      "order": 3,
+      "role_type": "evaluator",
+      "name": "Mabby Amouie",
+      "title": "Chief Data & AI Officer",
+      "source_url": "https://www.evanta.com/cdao/atlanta",
+      "verified_date": "2026-12-28",
+      "why": "Senior owner of data and AI, and sits on the Atlanta chief data officer community's governing body. Likely budget voice; the reporting line is not public."
+    },
+    {
+      "order": 4,
+      "role_type": "signer",
+      "name": "Anil Bhatt",
+      "title": "EVP and Chief Information and Digital Officer",
+      "source_url": "https://www.norfolksouthern.com/en/newsroom/story-yard/putting-technology-to-work--a-year-of-innovation",
+      "verified_date": "2026-12-28",
+      "why": "Speaks for the inspection AI in public, and digital spending sits in this role."
+    }
+  ],
+  "first_move": "Publish a short test on public rail images showing, for each defect type, the point where more labels stop helping. Send it to the computer vision team with the UVeye story.",
+  "opening_steps": [
+    {
+      "n": 1,
+      "action": "Publish a \"when to stop labeling\" chart on public rail images: for each defect type, the point where more labels stop helping. Use a dataset whose licence allows it.",
+      "target": "Aashis K.",
+      "target_title": "Sr. Computer Vision Scientist",
+      "channel": "LinkedIn",
+      "timing": "Weeks 1 to 3",
+      "outcome": "A reply from someone who does the work"
+    },
+    {
+      "n": 2,
+      "action": "Share the UVeye story and offer a call between the two teams, if UVeye agrees.",
+      "target": "Akshay Chauhan",
+      "target_title": "Sr. Director Analytics (Digital and Technology)",
+      "channel": "Email",
+      "timing": "Week 4",
+      "outcome": "A first meeting with the team lead"
+    },
+    {
+      "n": 3,
+      "action": "Offer a small pilot on one rare defect: find the most useful images, label only those, compare the results.",
+      "target": "Akshay Chauhan",
+      "target_title": "Sr. Director Analytics (Digital and Technology)",
+      "channel": "Email",
+      "timing": "Weeks 5 to 8",
+      "outcome": "One defect type, agreed pass rules"
+    },
+    {
+      "n": 4,
+      "action": "Meet the wider data leadership in Atlanta, around the chief data officer community dinner on Mar 25.",
+      "target": "Mabby Amouie",
+      "target_title": "Chief Data & AI Officer",
+      "channel": "In person, Atlanta",
+      "timing": "Late March",
+      "outcome": "A budget owner who knows the pilot"
+    },
+    {
+      "n": 5,
+      "action": "Bring a one-page result: review hours saved, rare defects found, time from new camera to working model.",
+      "target": "Anil Bhatt",
+      "target_title": "EVP and Chief Information and Digital Officer",
+      "channel": "Email",
+      "timing": "After the pilot",
+      "outcome": "Go-ahead for a paid first project"
+    }
+  ],
+  "risks": [
+    "The Union Pacific merger review runs into the second half of 2027. A large multi-year contract may wait, so start with a small pilot.",
+    "They build a lot in-house and may prefer open-source labeling tools.",
+    "No computer vision or data labeling job found on their careers site on Dec 28.",
+    "Encord has no rail story yet, so the first pitch leans on vehicle inspection.",
+    "No warm route found. The first contact is cold."
+  ],
+  "open_questions": [
+    "Which defects are hardest to find enough examples of?",
+    "How often do the 131 models need new labels? The public answers differ.",
+    "Who holds the budget for labeling tools?",
+    "Is anyone at Encord already talking to them?"
+  ],
+  "scores": {
+    "data_match": 24,
+    "why_now": 12,
+    "proof": 11,
+    "deal_size": 12,
+    "reach": 11,
+    "brand": 8
+  },
+  "evidence": {
+    "data_match": "About 1,000 images per railcar at 11 portals, plus wheel and track systems; 92 car-inspection and 39 track-inspection models built in house and continuously retrained (Railway Age, 2026-07-22).",
+    "why_now": "Year-in-review post adds a wheel inspection system and grows track-inspection locomotives to 31 (NS, 2026-12-15). No computer vision job found on NS's board (Dec 28) and the merger decision is mid-2027 or later, so not full marks.",
+    "proof": "UVeye (inspection of moving vehicles, 20 to 30% better annotation rate) and Zeitview (infrastructure inspection); no rail story.",
+    "deal_size": "131 models across car, wheel and track inspection; a merged railroad would be far larger. A strong build culture caps the platform share.",
+    "reach": "Data science and CV team in Atlanta (Eastern time); no warm path found.",
+    "brand": "First Class I railroad for Encord; opens rail and industrial inspection."
+  },
+  "last_checked": "2026-12-28"
+}

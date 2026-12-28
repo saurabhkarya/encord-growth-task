@@ -1,0 +1,65 @@
+[
+  {
+    "account": "jnj-medtech",
+    "rival": "In-house tooling",
+    "finding": "J&J builds its own surgical data stack. The Polyphonic Principal AI Lead post asks for 'AI-assisted annotations' as a platform building block and for build vs. buy trade-offs. A MONARCH computer vision post asks for 'innovative annotation pipelines'. NVIDIA's GTC 2026 release says J&J MedTech uses Isaac Sim and Cosmos-based post-training workflows.",
+    "date": "2026-07-14",
+    "url": "https://www.padmi.ai/jobs/johnson-johnson/principal-ai-lead-surgical-ai--9a2ca64b-780f-49ee-8358-119a2c16b015",
+    "risk": "medium",
+    "checked": "2026-12-21. Also: https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world (2026-03-16)"
+  },
+  {
+    "account": "jnj-medtech",
+    "rival": "Scale AI, Labelbox, Surge AI, Snorkel, V7, Roboflow, SuperAnnotate, Appen, Mercor, Turing",
+    "finding": "No public tie found between J&J MedTech (or Polyphonic) and any of these. Context only: Labelbox publishes an Intuitive Surgical customer story on surgical instrument tracking in video, so Labelbox is the rival a J&J surgical video team is most likely to compare.",
+    "date": "2026-12-21",
+    "url": "https://labelbox.com/customers/intuitive-surgical-customer-story",
+    "risk": "none found",
+    "checked": "2026-12-21: customer and case study pages and homepages of scale.com (incl. /customers, /robotics), labelbox.com (/ and /customers), surgehq.ai, snorkel.ai (/ and /case-studies), v7labs.com (/ and /case-studies), roboflow.com (/ and /customers), superannotate.com (/ and /customers), appen.com (/ and /case-studies), turing.com; mercor.com blocked automated reads (403). Web searches for J&J or Polyphonic with each vendor name; site:snorkel.ai and site:scale.com searches; J&J MedTech job posts on Workday and aggregators (Polyphonic AI Lab, Principal AI Lead, MONARCH CV, Navigation R&D) for named tools; J&J press releases on Polyphonic, NVIDIA and AWS."
+  },
+  {
+    "account": "skild-ai",
+    "rival": "In-house tooling",
+    "finding": "Skild runs data collection and annotation itself, mostly in Bengaluru. Open Greenhouse posts include Manager - Data Collection (updated 2026-12-18), Program Manager - Data Collection & Annotation (egocentric, UMI and teleop data; coordinates unnamed third-party vendors), Senior Master Annotator (gold sets, inter-annotator agreement) and Computer Vision engineers who 'design labeling strategies and tooling'. NVIDIA says Skild uses Cosmos Curator, which 'helps annotate, filter and organize data at scale' (2026-09-10).",
+    "date": "2026-12-18",
+    "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5514597008",
+    "risk": "medium",
+    "checked": "2026-12-21. Also: https://job-boards.greenhouse.io/skildai-careers/jobs/5254601008, https://job-boards.greenhouse.io/skildai-careers/jobs/5135207008, https://job-boards.greenhouse.io/skildai-careers/jobs/5239930008, https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/"
+  },
+  {
+    "account": "skild-ai",
+    "rival": "Scale AI",
+    "finding": "Indirect only. Universal Robots, which Skild named as a deployment partner on 2026-03-16, launched the UR AI Trainer with Scale AI at GTC 2026 to capture robot training data on UR arms. No direct Skild and Scale AI tie found.",
+    "date": "2026-03-16",
+    "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-scale-ai-launch-imitation-learning-system-accelerate-ai-training-lab-to-factory/",
+    "risk": "low",
+    "checked": "2026-12-21. Skild partner release: https://www.globenewswire.com/news-release/2026/03/17/3256839/0/en/skild-ai-expands-generalized-robot-intelligence-across-industries-with-abb-robotics-universal-robots-and-nvidia.html ; scale.com/robotics and scale.com/customers show no Skild mention."
+  },
+  {
+    "account": "skild-ai",
+    "rival": "Labelbox, Surge AI, Snorkel, V7, Roboflow, SuperAnnotate, Appen, Mercor, Turing",
+    "finding": "No public tie found. Context: Labelbox's homepage now sells robotics data collection (egocentric and teleoperated demos), so it competes for the same work.",
+    "date": "2026-12-21",
+    "url": "https://boards-api.greenhouse.io/v1/boards/skildai-careers/jobs?content=true",
+    "risk": "none found",
+    "checked": "2026-12-21: all 56 live Skild Greenhouse posts scanned for Scale, Labelbox, Surge, Snorkel, V7, Roboflow, SuperAnnotate, Appen, Mercor, Turing, CVAT, Label Studio, Kognic (none named); rival homepages and customer pages listed for jnj-medtech; web searches for Skild with each vendor; Skild and NVIDIA press releases; NVIDIA AI Podcast ep. 295 (2026-04-22) on Skild's data mix."
+  },
+  {
+    "account": "norfolk-southern",
+    "rival": "In-house tooling",
+    "finding": "Norfolk Southern's own data science and AI team built its inspection models, 92 for railcars and 39 for track. A team that builds this much may also prefer its own labeling setup.",
+    "date": "2026-07-22",
+    "url": "https://www.railwayage.com/mechanical/picture-perfect/",
+    "risk": "medium",
+    "checked": "2026-12-28"
+  },
+  {
+    "account": "norfolk-southern",
+    "rival": "Scale AI, Labelbox, SuperAnnotate, V7",
+    "finding": "No public tie found between Norfolk Southern and any of these.",
+    "date": "2026-12-21",
+    "url": "https://jobs.nscorp.com/search/?q=computer+vision",
+    "risk": "none found",
+    "checked": "2026-12-21: web searches for Norfolk Southern with each vendor, its newsroom and its careers site."
+  }
+]

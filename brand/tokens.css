@@ -1,0 +1,261 @@
+/* Encord brand tokens
+   Captured 2026-12-21 from encord.com (marketing site, incl. /new-york/), app.encord.com/login (product UI)
+   and docs.encord.com, by reading computed styles and CSS custom properties with Playwright.
+   Values are Encord's own; names are ours (prefix --enc-). See BRAND.md for where each is used.
+   Light is the default. Dark values come from the web app's .dark theme and docs dark mode.
+   Fonts: only open-licence files are in ./assets/fonts (SIL OFL 1.1). Paths below are relative to this file. */
+
+/* ---------- Fonts (self-hosted, SIL OFL 1.1) ---------- */
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 300; font-display: swap; src: url("assets/fonts/dm-sans-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/dm-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/dm-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/dm-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans Variable"; font-style: normal; font-weight: 100 1000; font-display: swap; src: url("assets/fonts/dm-sans-latin-wght-normal.woff2") format("woff2-variations"); }
+@font-face { font-family: "DM Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/dm-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/dm-mono-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Serif"; font-style: normal; font-weight: 300; font-display: swap; src: url("assets/fonts/noto-serif-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Serif"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/noto-serif-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter Variable"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("assets/fonts/inter-latin-wght-normal.woff2") format("woff2-variations"); }
+
+:root {
+  color-scheme: light;
+
+  /* ---------- Core brand colours ---------- */
+  --enc-ink: #1b1916;               /* brand-ink: headings, primary text, wordmark, dark panels */
+  --enc-lime: #a6e40e;              /* THE accent: primary buttons, active states, number badges, highlights */
+  --enc-lime-light: #c4f53a;        /* brand-secondary-light / docs primary-light: dark-mode active, glows */
+  --enc-lime-dark: #7aaa0a;         /* brand-secondary-dark / docs primary-dark */
+  --enc-lime-text: #4d6b06;         /* lime that passes contrast on light: links, "Sign up" link, paper accent hover */
+  --enc-lime-deep: #425b06;         /* site primary button HOVER background (text turns white) */
+  --enc-lime-subtle: #f3f9e7;       /* sage tint: selected rows, accent backgrounds */
+  --enc-lime-wash: rgba(166, 228, 14, 0.14); /* docs sidebar active item background */
+  --enc-violet: #691df2;            /* brand-primary (legacy accent): used rarely, home gradients, a focus ring */
+  --enc-aubergine: #2c2330;         /* body copy on marketing pages (.type-body), outline button border at 30% */
+  --enc-nyc-night: #162000;         /* /new-york/ hero, header and dark panel (deep olive black) */
+
+  /* ---------- Surfaces (light) ---------- */
+  --enc-bg-page: #fafafa;           /* marketing body background */
+  --enc-bg-app: #f6f5f3;            /* web app background (neutral-25), also "paper" on NY page */
+  --enc-surface: #ffffff;           /* cards, login card, inputs */
+  --enc-surface-raised: #f7f9fa;    /* brand-neutral-50: outline buttons, light bands */
+  --enc-surface-hover: #edf0f2;     /* brand-neutral-200: outline button hover */
+  --enc-surface-inset: rgba(241, 239, 237, 0.7); /* app inset panels */
+  --enc-paper: #f6f5f3;             /* warm paper section (NY "The problem") */
+  --enc-paper-band: #dcd6ce;        /* paper band / app pressed state */
+  --enc-paper-grid: #c8cbc4;        /* NY grid sections base */
+  --enc-grid-line: rgba(150, 153, 146, 0.25); /* 1px grid lines, 16px cells */
+  --enc-grid-size: 16px;
+  --enc-dark-panel: #1b1916;        /* ink panels ("One platform", customer spotlight) */
+  --enc-scrim: rgba(27, 25, 22, 0.3);
+
+  /* ---------- Tints (illustration / section washes) ---------- */
+  --enc-tint-warm-white: #fef7f0;
+  --enc-tint-cream: #f4f0e8;
+  --enc-tint-sand: #e8e3dd;
+  --enc-tint-sage: #f3f9e7;
+  --enc-tint-lavender: #dad8ea;
+
+  /* ---------- Text ---------- */
+  --enc-text: #1b1916;              /* primary */
+  --enc-text-body: #4a4743;         /* paper-body: paragraph text on paper/grid sections */
+  --enc-text-muted: #5a5753;        /* paper-muted / app muted-foreground: eyebrows, meta */
+  --enc-text-soft: rgba(27, 25, 22, 0.7); /* nav dropdown descriptions, secondary lines */
+  --enc-text-faint: #817f7c;        /* neutral-600: placeholders, disabled */
+  --enc-text-inverse: #ffffff;
+  --enc-text-inverse-soft: rgba(255, 255, 255, 0.7);
+  --enc-text-on-accent: #1b1916;    /* text on lime is ALWAYS ink, never white (until hover) */
+  --enc-link: #4d6b06;
+
+  /* ---------- Borders ---------- */
+  --enc-border: #dfe5e9;            /* brand-neutral-300: section dividers, card outlines */
+  --enc-border-subtle: rgba(27, 25, 22, 0.055); /* app hairline */
+  --enc-border-hover: rgba(27, 25, 22, 0.18);
+  --enc-border-button: rgba(44, 35, 48, 0.3);  /* outline button */
+  --enc-border-strong: #1b1916;
+  --enc-border-input: #5a5753;      /* app text input */
+  --enc-border-on-dark: rgba(255, 255, 255, 0.3);
+  --enc-paper-rule: #d5d0c8;
+
+  /* ---------- Neutral scale (web app, warm greys) ---------- */
+  --enc-neutral-25: #f6f5f3;
+  --enc-neutral-50: #faf9f7;
+  --enc-neutral-100: #f1f1f1;
+  --enc-neutral-150: #eaeaea;
+  --enc-neutral-200: #f1efed;
+  --enc-neutral-300: #e5e4e2;
+  --enc-neutral-400: #d3d2d0;
+  --enc-neutral-500: #c1c1c0;
+  --enc-neutral-600: #817f7c;
+  --enc-neutral-800: #5a5753;
+  --enc-neutral-900: #1b1916;
+  --enc-neutral-950: #1f1e1b;
+  --enc-neutral-975: #171614;
+  --enc-neutral-1000: #0f0e0c;
+
+  /* ---------- Status (web app) ---------- */
+  --enc-success: #4f991d;  --enc-success-text: #3f7a03;  --enc-success-subtle: #f8fff0;
+  --enc-warning: #d76c00;  --enc-warning-text: #b44c00;  --enc-warning-subtle: #fff9f0;
+  --enc-error: #cd2d24;    --enc-error-text: #cd2d24;    --enc-error-subtle: #fff3f0;  --enc-error-hover: #a9251e;
+  --enc-info: #2563eb;     --enc-info-text: #1d4ed8;     --enc-info-subtle: #eaf2fe;
+  --enc-magenta-text: #8b0f5d;
+
+  /* ---------- Data / charts ---------- */
+  /* Web app categorical chart palette (muted, earthy) */
+  --enc-chart-1: #3c6293; --enc-chart-2: #7b995d; --enc-chart-3: #8b4c66;
+  --enc-chart-4: #9780b4; --enc-chart-5: #966f40; --enc-chart-6: #398281;
+  /* Workflow stage colours (app): annotation, agent, review, consensus, done */
+  --enc-stage-annotation: #8e4969; --enc-stage-agent: #705f9f; --enc-stage-review: #b48a4c;
+  --enc-stage-consensus: #439389;  --enc-stage-done: #4e7d43;
+  /* Editorial data tokens (Data Labs / NY "dl" system): one lime highlight on quiet earth tones */
+  --enc-data-primary: #252a29;
+  --enc-data-secondary: #685c46;
+  --enc-data-highlight: #a6e40e;
+  --enc-data-ghost: #d9d9d9;
+  --enc-data-baseline: #b1aa99;
+  --enc-data-mid: #7d7e7a;
+  --enc-data-soft: #a29a8a;
+  --enc-tone-clay: #dfa799;
+  --enc-tone-umber: #421f0c;
+  --enc-tone-slate: #899dab;
+
+  /* ---------- Gradients (as used) ---------- */
+  --enc-gradient-hero-wash: linear-gradient(192.6deg, rgba(254, 247, 240, 0.6) 0%, rgba(223, 229, 233, 0.6) 50%, rgba(168, 230, 16, 0.6) 100%);
+  --enc-gradient-image-fade: linear-gradient(rgba(0, 0, 0, 0) 40%, #1b1916 90%);
+  --enc-gradient-sky-sand: linear-gradient(#f3f8fb, #e8e3dd);
+  --enc-gradient-slate: linear-gradient(50.23deg, #899dab 21.86%, #252a29 111.5%);
+  --enc-grid-bg: linear-gradient(var(--enc-grid-line) 1px, transparent 0), linear-gradient(90deg, var(--enc-grid-line) 1px, transparent 0);
+
+  /* ---------- Type families ---------- */
+  --enc-font-sans: "DM Sans", "DM Sans Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --enc-font-serif: "Noto Serif", Georgia, Cambria, "Times New Roman", serif;
+  --enc-font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --enc-font-ui: "Inter Variable", Inter, system-ui, -apple-system, "Segoe UI", sans-serif; /* app + docs body */
+  --enc-font-numeral: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace; /* stands in for Gridlite PE (commercial) */
+
+  /* ---------- Type scale (desktop >= 1024px; see BRAND.md for mobile steps) ---------- */
+  --enc-type-display: 300 98px/96px var(--enc-font-sans);      --enc-tracking-display: -0.04em;
+  --enc-type-display-md: 300 80px/80px var(--enc-font-sans);   --enc-tracking-display-md: -0.04em;
+  --enc-type-serif-display: 300 80px/1.08 var(--enc-font-serif); --enc-tracking-serif-display: -0.04em;
+  --enc-type-serif-h2: 300 64px/1.08 var(--enc-font-serif);    --enc-tracking-serif-h2: -0.03em;
+  --enc-type-serif-h3: 300 25.5px/1.18 var(--enc-font-serif);  --enc-tracking-serif-h3: -0.03em;
+  --enc-type-h2: 300 60px/1 var(--enc-font-sans);              --enc-tracking-h2: -2.1px;
+  --enc-type-h3: 300 40px/1.1 var(--enc-font-sans);            --enc-tracking-h3: -1.2px;
+  --enc-type-h4: 300 24px/1.375 var(--enc-font-sans);          --enc-tracking-h4: -0.48px;
+  --enc-type-quote: 300 40px/1.3 var(--enc-font-sans);         --enc-tracking-quote: -1.4px;
+  --enc-type-lead: 300 24px/1.5 var(--enc-font-sans);          --enc-tracking-lead: -0.01em;
+  --enc-type-body-lg: 400 18px/1.4 var(--enc-font-sans);       --enc-tracking-body-lg: -0.18px;
+  --enc-type-body: 400 16px/1.6 var(--enc-font-sans);          --enc-tracking-body: -0.16px;
+  --enc-type-ui: 500 16px/24px var(--enc-font-sans);           --enc-tracking-ui: -0.16px;   /* nav, buttons */
+  --enc-type-small: 400 14px/1.5 var(--enc-font-sans);         --enc-tracking-small: -0.16px;
+  --enc-type-fine: 400 12px/16px var(--enc-font-sans);         --enc-tracking-fine: 0;       /* legal, consent */
+  --enc-type-eyebrow: 400 13px/1.5 var(--enc-font-mono);       --enc-tracking-eyebrow: 0.08em; /* UPPERCASE */
+  --enc-type-mono-label: 500 12px/16px var(--enc-font-mono);   --enc-tracking-mono-label: 0.08em; /* UPPERCASE */
+  --enc-type-caption: 400 12px/18px var(--enc-font-mono);
+  --enc-type-stat: 300 64px/1 var(--enc-font-serif);           --enc-tracking-stat: -0.03em;
+  --enc-type-numeral-lg: 600 56px/56px var(--enc-font-numeral); --enc-tracking-numeral: -0.02em;
+  --enc-type-numeral-md: 600 32px/32px var(--enc-font-numeral);
+  --enc-type-numeral-sm: 600 18px/20px var(--enc-font-numeral);
+  /* Product UI (app + docs) */
+  --enc-type-app-title: 500 30px/36px var(--enc-font-sans);    --enc-tracking-app-title: -0.6px;
+  --enc-type-docs-h1: 600 36px/40px var(--enc-font-ui);        --enc-tracking-docs-h1: -0.9px;
+  --enc-type-docs-h2: 600 24px/32px var(--enc-font-ui);        --enc-tracking-docs-h2: -0.6px;
+  --enc-type-app-body: 400 14px/22px var(--enc-font-ui);
+  --enc-type-app-label: 500 14px/22px var(--enc-font-ui);
+  --enc-type-app-input: 400 16px/24px var(--enc-font-ui);
+
+  /* ---------- Spacing (4px base) ---------- */
+  --enc-space-1: 4px;  --enc-space-2: 8px;  --enc-space-3: 12px; --enc-space-4: 16px;
+  --enc-space-5: 20px; --enc-space-6: 24px; --enc-space-7: 28px; --enc-space-8: 32px;
+  --enc-space-10: 40px; --enc-space-12: 48px; --enc-space-16: 64px; --enc-space-20: 80px; --enc-space-24: 96px;
+  --enc-section-y: 80px;            /* 96px on feature sections */
+  --enc-gutter: 32px;               /* 20px on home grid, 16px mobile */
+  --enc-container: 1200px;          /* NY content; home frame 1440px, 1280px inner */
+  --enc-header-height: 72px;
+
+  /* ---------- Radii ---------- */
+  --enc-radius-xs: 4px;
+  --enc-radius-sm: 6px;
+  --enc-radius-md: 8px;             /* nav items, inputs, app card, small buttons */
+  --enc-radius-app-button: 10px;
+  --enc-radius-lg: 12px;            /* site buttons, cards, images, docs search + sidebar items */
+  --enc-radius-xl: 16px;            /* docs cards */
+  --enc-radius-card: 18px;
+  --enc-radius-panel: 24px;
+  --enc-radius-pill: 9999px;        /* number badges, status pills, chips */
+
+  /* ---------- Elevation (mostly flat) ---------- */
+  --enc-shadow-none: none;
+  --enc-shadow-soft: 0 0 20px rgba(0, 0, 0, 0.06);   /* only shadow on marketing pages (floating cards) */
+  --enc-shadow-ledge: 0 2px 0 0 rgba(10, 10, 10, 0.15); /* app dark buttons */
+
+  /* ---------- Focus ---------- */
+  --enc-focus-outline: 2px solid #1b1916;  --enc-focus-offset: 2px;   /* site links (dl-link) */
+  --enc-focus-ring: 0 0 0 2px rgba(27, 25, 22, 0.3);                  /* site controls */
+  --enc-focus-ring-app: 2px solid #817f7c;                            /* app inputs */
+
+  /* ---------- Motion ---------- */
+  --enc-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --enc-duration-fast: 150ms;
+  --enc-duration: 300ms;            /* buttons: transition-colors 300ms */
+
+  /* ---------- Component tokens ---------- */
+  --enc-btn-primary-bg: #a6e40e;     --enc-btn-primary-text: #1b1916;
+  --enc-btn-primary-hover-bg: #425b06; --enc-btn-primary-hover-text: #ffffff;
+  --enc-btn-secondary-bg: #f7f9fa;   --enc-btn-secondary-text: #1b1916; --enc-btn-secondary-border: rgba(44, 35, 48, 0.3);
+  --enc-btn-secondary-hover-bg: #edf0f2;
+  --enc-btn-ghost-hover-bg: rgba(241, 241, 241, 0.8); /* nav items */
+  --enc-btn-dark-bg: #1b1916;        --enc-btn-dark-text: #ffffff;  --enc-btn-dark-hover-bg: rgba(27, 25, 22, 0.9);
+  --enc-btn-default-bg: #f6f5f3;     --enc-btn-default-border: #eaeaea; --enc-btn-default-hover-bg: rgba(232, 227, 221, 0.5); --enc-btn-default-hover-border: #c1c1c0;
+  --enc-btn-pad: 10px 20px;          --enc-btn-height: 44px;  --enc-btn-height-app: 40px;
+  --enc-nav-item-pad: 8px 14px;
+  --enc-input-bg: #ffffff;           --enc-input-border: #5a5753; --enc-input-height: 40px; --enc-input-pad: 7px 11px;
+  --enc-table-border: #dfe5e9;       --enc-table-head-text: #5a5753; --enc-table-row-hover: rgba(244, 240, 232, 0.8);
+}
+
+/* ---------- Dark treatment ----------
+   Source: app.encord.com .dark theme + docs.encord.com dark mode. The marketing site has no dark mode;
+   it uses dark panels (ink #1b1916, NYC night #162000) inside light pages. */
+:root[data-theme="dark"], .enc-dark {
+  color-scheme: dark;
+  --enc-bg-page: #0f0e0c;            /* neutral-1000 */
+  --enc-bg-app: #0f0e0c;
+  --enc-surface: #171614;            /* card: neutral-975 */
+  --enc-surface-raised: #1f1e1b;     /* popover / default button: neutral-950 */
+  --enc-surface-hover: rgba(246, 245, 243, 0.05);
+  --enc-surface-inset: rgba(246, 245, 243, 0.06);
+  --enc-paper: #171614;
+  --enc-dark-panel: #0f0e0c;
+  --enc-scrim: rgba(0, 0, 0, 0.6);
+  --enc-text: #f6f5f3;
+  --enc-text-body: #e8e7e6;
+  --enc-text-muted: #c1c1c0;
+  --enc-text-soft: rgba(246, 245, 243, 0.7);
+  --enc-text-faint: #817f7c;
+  --enc-link: #719d09;
+  --enc-lime-text: #719d09;
+  --enc-lime-subtle: rgba(166, 228, 14, 0.1);
+  --enc-lime-wash: rgba(196, 245, 58, 0.92); /* docs dark: active item is solid light lime with ink text */
+  --enc-border: rgba(246, 245, 243, 0.07);
+  --enc-border-subtle: rgba(246, 245, 243, 0.07);
+  --enc-border-hover: rgba(246, 245, 243, 0.12);
+  --enc-border-button: #5a5753;
+  --enc-border-input: rgba(246, 245, 243, 0.15);
+  --enc-success-text: #66c526; --enc-success-subtle: #172012;
+  --enc-warning-text: #ff9e57; --enc-warning-subtle: #2b1c11;
+  --enc-error-text: #f2655b;   --enc-error-subtle: #291313;
+  --enc-info-text: #60a5fa;    --enc-info-subtle: rgba(96, 165, 250, 0.12);
+  --enc-magenta-text: #f0a6d0;
+  --enc-chart-1: #5a7ca8; --enc-chart-2: #758f5c; --enc-chart-3: #9f677d;
+  --enc-chart-4: #a590be; --enc-chart-5: #c39f75; --enc-chart-6: #81bebd;
+  --enc-stage-annotation: #c889a4; --enc-stage-agent: #7e70a8; --enc-stage-review: #967341;
+  --enc-stage-consensus: #47887f;  --enc-stage-done: #82ac79;
+  --enc-btn-secondary-bg: #1f1e1b; --enc-btn-secondary-text: #e8e7e6; --enc-btn-secondary-border: #5a5753;
+  --enc-btn-secondary-hover-bg: #2a2724;
+  --enc-btn-default-bg: #1f1e1b; --enc-btn-default-border: #5a5753; --enc-btn-default-hover-bg: #2a2724; --enc-btn-default-hover-border: #7a7773;
+  --enc-btn-ghost-hover-bg: rgba(255, 255, 255, 0.08);
+  --enc-input-bg: #171614; --enc-input-border: rgba(246, 245, 243, 0.15);
+  --enc-table-border: rgba(246, 245, 243, 0.07); --enc-table-head-text: #c1c1c0; --enc-table-row-hover: rgba(246, 245, 243, 0.05);
+  --enc-focus-outline: 2px solid #f6f5f3;
+  --enc-focus-ring: 0 0 0 2px rgba(246, 245, 243, 0.25);
+  --enc-focus-ring-app: 2px solid #817f7c;
+}
